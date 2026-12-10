@@ -1,33 +1,80 @@
+{%- assign root = '/click-para-chatear/' -%}
+{%- assign markets = site.data.click_to_chat.markets -%}
+{%- assign market = markets[page.locale] -%}
+{%- assign copy = site.data.click_to_chat[market.copy] -%}
+{%- assign navigation = copy.navigation -%}
+{%- assign help_anchor = 'getting-started' -%}
+{%- if market.copy == 'es' -%}
+  {%- assign help_anchor = 'primeros-pasos' -%}
+{%- endif -%}
+{%- capture base -%}{% include click-to-chat/localized-url.html locale=page.locale section='home' %}{%- endcapture -%}
+{%- capture support_url -%}{% include click-to-chat/localized-url.html locale=page.locale section='support' %}{%- endcapture -%}
+{%- capture privacy_url -%}{% include click-to-chat/localized-url.html locale=page.locale section='privacy' %}{%- endcapture -%}
+{%- assign support_url = support_url | strip | relative_url -%}
+{%- assign privacy_url = privacy_url | strip | relative_url -%}
+{%- assign origin = site.url | default: 'https://juancazalla.github.io' -%}
+{%- assign title = copy.title -%}
+{%- assign description = copy.intro -%}
+{%- if page.section == 'support' -%}
+  {%- assign title = navigation.support | append: ' · ' | append: copy.brand -%}
+  {%- assign description = copy.support_intro -%}
+{%- elsif page.section == 'privacy' -%}
+  {%- assign title = navigation.privacy | append: ' · ' | append: copy.brand -%}
+  {%- assign description = copy.privacy_intro -%}
+{%- endif -%}
 <!doctype html>
-<html lang="es">
+<html lang="{{ page.locale }}"{% if market.dir %} dir="{{ market.dir }}"{% endif %}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ page.description | escape }}">
-  <title>{{ page.title | escape }}</title>
-  <link rel="icon" href="{{ '/click-para-chatear/icono.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/click-para-chatear/estilos.css' | relative_url }}">
+  <meta name="description" content="{{ description | escape }}">
+  <title>{{ title | escape }}</title>
+  <link rel="icon" href="{{ root | append: 'icono.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ root | append: 'estilos.css' | relative_url }}">
+  {% for option in markets %}
+    {% assign locale = option[0] %}
+    {% capture alternate %}{% include click-to-chat/localized-url.html locale=locale section=page.section %}{% endcapture %}
+    <link rel="alternate" hreflang="{{ option[0] }}" href="{{ alternate | strip | relative_url | prepend: origin }}">
+  {% endfor %}
 </head>
-<body{% if page.landing %} class="landing-page"{% endif %}>
+<body{% if page.section == 'home' %} class="landing-page"{% endif %}>
   <header class="header-bar">
     <div class="site-header shell">
-      <a class="brand" href="{{ '/click-para-chatear/' | relative_url }}">
-        <img src="{{ '/click-para-chatear/icono.png' | relative_url }}" width="50" height="50" alt="">
-        Click para Chatear
+      <a class="brand" href="{{ base | strip | relative_url }}">
+        <img src="{{ root | append: 'icono.png' | relative_url }}" width="50" height="50" alt="">
+        {{ copy.brand | escape }}
       </a>
-      <nav aria-label="Navegación principal" class="site-nav">
-        <a href="{{ '/click-para-chatear/soporte/' | relative_url }}"{% if page.url == '/click-para-chatear/soporte/' %} aria-current="page"{% endif %}>Soporte</a>
-        <a href="{{ '/click-para-chatear/privacidad/' | relative_url }}"{% if page.url == '/click-para-chatear/privacidad/' %} aria-current="page"{% endif %}>Privacidad</a>
+      <nav aria-label="{{ navigation.label | escape }}" class="site-nav">
+        <a href="{{ support_url }}"{% if page.section == 'support' %} aria-current="page"{% endif %}>{{ navigation.support | escape }}</a>
+        <a href="{{ privacy_url }}"{% if page.section == 'privacy' %} aria-current="page"{% endif %}>{{ navigation.privacy | escape }}</a>
+        <details class="languages">
+          <summary aria-label="{{ navigation.language | escape }}: {{ market.name | escape }}">{{ market.name | escape }}</summary>
+          <ul>
+            {% for option in markets %}
+              {% assign locale = option[0] %}
+              {% capture alternate %}{% include click-to-chat/localized-url.html locale=locale section=page.section %}{% endcapture %}
+              <li><a href="{{ alternate | strip | relative_url }}" lang="{{ option[0] }}" hreflang="{{ option[0] }}" dir="auto"{% if option[0] == page.locale %} aria-current="page"{% endif %}>{{ option[1].name | escape }}</a></li>
+            {% endfor %}
+          </ul>
+        </details>
       </nav>
     </div>
   </header>
-  <main{% unless page.landing %} class="shell article"{% endunless %}>
-    {{ content }}
-  </main>
+  {% if page.section == 'home' %}
+    <main>
+      {% include click-to-chat/landing.html %}
+    </main>
+  {% else %}
+    <main class="shell article">
+      {% assign article = 'click-to-chat/' | append: page.section | append: '/' | append: market.copy | append: '.md' %}
+      {% capture article_content %}{% include {{ article }} %}{% endcapture %}
+      {{ article_content | markdownify }}
+    </main>
+  {% endif %}
   <footer class="site-footer shell">
     <span>Cazalla Squared</span>
-    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Términos de uso</a>
-    <a href="mailto:cazallasquared@gmail.com">Contacto</a>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">{{ navigation.terms | escape }}</a>
+    <a href="mailto:cazallasquared@gmail.com">{{ navigation.contact | escape }}</a>
   </footer>
 </body>
 </html>

@@ -1,0 +1,8 @@
+{%- assign prefix = '/click-para-chatear/' -%}
+{%- if include.locale == 'es-es' -%}
+  {{- prefix -}}
+  {%- if include.section == 'support' -%}soporte/{%- elsif include.section == 'privacy' -%}privacidad/{%- endif -%}
+{%- else -%}
+  {{- prefix -}}{{- include.locale -}}/
+  {%- unless include.section == 'home' -%}{{ include.section }}/{%- endunless -%}
+{%- endif -%}

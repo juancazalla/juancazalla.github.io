@@ -1,0 +1,25 @@
+brand: Click to Chat
+title: Click to Chat for iPhone and iPad
+navigation: { label: Main navigation, support: Support, privacy: Privacy, language: Choose language, terms: Terms of Use, contact: Contact }
+headline: Start a chat
+highlight: without saving the number.
+intro: Type, paste, or scan a number and open a chat in Apple Messages, WhatsApp, WhatsApp Business, or Telegram. You can draft a message first.
+download: Download on the App Store
+help_link: How to start a chat
+dialer_alt: Dialer with a phone number ready to open a chat
+messages_alt: Quick Messages screen with several saved messages
+messages_title: Keep your go-to messages handy
+messages_intro: Save a reply you often send, an appointment reminder, or a delivery update. Pick it when you open a chat, edit it if needed, and sync your quick messages with iCloud.
+features_title: More ways to start a chat
+features:
+  - title: Paste an unknown number
+    body: Copy a number from your call history or another app. Paste it into the dialer, check the country code, and open the chat.
+  - title: Scan a phone number
+    body: Point your camera at a card or sign, or select a photo. When several numbers appear, pick the one you want.
+  - title: Find numbers in Recents
+    body: Give a number a nickname. Find it again by number or nickname without adding it to Contacts.
+  - title: Share your number with a link or QR code
+    body: Make a WhatsApp link or QR code so people can reach you. You can include a message to get the chat started.
+independence: Click to Chat is an independent app by Cazalla Squared. It is not an official WhatsApp or Meta app and is not affiliated with either company.
+support_intro: Get help opening chats, choosing a messaging app, and managing purchases.
+privacy_intro: How Click to Chat handles data and how to exercise your privacy choices.

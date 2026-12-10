@@ -1,0 +1,25 @@
+brand: Click to Chat
+title: Click to Chat para iPhone e iPad
+navigation: { label: Navegação principal, support: Suporte, privacy: Privacidade, language: Escolher idioma, terms: Termos de Uso, contact: Contato }
+headline: Abra uma conversa
+highlight: sem salvar o número.
+intro: Digite, cole ou escaneie um número e abra a conversa no Mensagens da Apple, WhatsApp, WhatsApp Business ou Telegram. Se quiser, escreva a mensagem antes de continuar.
+download: Baixar na App Store
+help_link: Como abrir uma conversa
+dialer_alt: Discador com um número pronto para abrir uma conversa
+messages_alt: Tela de mensagens rápidas com vários textos salvos
+messages_title: Tenha à mão as mensagens que você mais usa
+messages_intro: Salve uma resposta frequente, um lembrete de compromisso ou um aviso de entrega. Escolha o texto ao abrir a conversa, edite se precisar e sincronize suas mensagens rápidas com o iCloud.
+features_title: Mais formas de começar uma conversa
+features:
+  - title: Cole um número desconhecido
+    body: Copie um número do histórico de ligações ou de outro app. Cole no discador, confira o código do país e abra a conversa.
+  - title: Escaneie um número de telefone
+    body: Aponte a câmera para um cartão ou uma placa, ou selecione uma foto. Se aparecerem vários números, escolha o que deseja usar.
+  - title: Encontre números em Recentes
+    body: Dê um apelido a um número e encontre-o depois pelo número ou apelido, sem adicioná-lo aos Contatos.
+  - title: Compartilhe seu número por link ou código QR
+    body: Crie um link ou código QR para receber mensagens pelo WhatsApp. Você pode incluir uma mensagem inicial.
+independence: Click to Chat é um app independente da Cazalla Squared. Não é um app oficial do WhatsApp ou da Meta e não tem vínculo com nenhuma das empresas.
+support_intro: Ajuda para abrir conversas, escolher um app de mensagens e gerenciar compras.
+privacy_intro: Como o Click to Chat trata os dados e como exercer suas opções de privacidade.

@@ -1,0 +1,25 @@
+brand: Click para Chatear
+title: Click para Chatear para iPhone y iPad
+navigation: { label: Navegación principal, support: Soporte, privacy: Privacidad, language: Elegir idioma, terms: Términos de uso, contact: Contacto }
+headline: Abre un chat
+highlight: sin guardar el número.
+intro: Escribe, pega o escanea un número y abre el chat en Mensajes de Apple, WhatsApp, WhatsApp Business o Telegram. Si quieres, prepara el mensaje antes de continuar.
+download: Descargar en el App Store
+help_link: Cómo abrir un chat
+dialer_alt: Marcador con un número listo para abrir un chat
+messages_alt: Pantalla de Mensajes rápidos con varios textos guardados
+messages_title: Ten a mano lo que escribes a menudo
+messages_intro: Guarda una respuesta habitual, un recordatorio de cita o un aviso de entrega. Elige el texto al abrir el chat, ajústalo si hace falta y sincroniza tus mensajes rápidos con iCloud.
+features_title: Más formas de empezar un chat
+features:
+  - title: Pega un número desconocido
+    body: Copia un número del historial de llamadas o de otra app. Pégalo en el marcador, comprueba el prefijo del país y abre el chat.
+  - title: Escanea un número
+    body: Apunta la cámara a una tarjeta o un cartel, o selecciona una foto. Si aparecen varios números, elige el que quieras usar.
+  - title: Encuentra números en Recientes
+    body: Pon un apodo a un número y encuéntralo más tarde por el número o el apodo, sin añadirlo a Contactos.
+  - title: Comparte tu número por enlace o QR
+    body: Crea un enlace o un código QR para que te escriban por WhatsApp. Puedes incluir un mensaje inicial.
+independence: Click para Chatear es una aplicación independiente de Cazalla Squared. No es una aplicación oficial de WhatsApp ni de Meta, y no está afiliada a ninguna de las dos empresas.
+support_intro: Ayuda para abrir chats, elegir la aplicación de mensajería y gestionar las compras.
+privacy_intro: Cómo trata Click para Chatear los datos y cómo ejercer tus opciones de privacidad.

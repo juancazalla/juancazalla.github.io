@@ -1,0 +1,25 @@
+brand: Click to Chat
+title: Click to Chat per iPhone e iPad
+navigation: { label: Navigazione principale, support: Assistenza, privacy: Privacy, language: Scegli la lingua, terms: Condizioni d’uso, contact: Contatti }
+headline: Apri una chat
+highlight: senza salvare il numero.
+intro: Digita, incolla o scansiona un numero e apri la chat in Messaggi di Apple, WhatsApp, WhatsApp Business o Telegram. Se vuoi, prepara il messaggio in anticipo.
+download: Scarica su App Store
+help_link: Come aprire una chat
+dialer_alt: Tastierino con un numero pronto per aprire una chat
+messages_alt: Schermata dei messaggi rapidi con vari testi salvati
+messages_title: Tieni a portata di mano i messaggi che usi spesso
+messages_intro: Salva una risposta abituale, un promemoria per un appuntamento o un avviso di consegna. Scegli il testo quando apri la chat, modificalo se serve e sincronizza i messaggi rapidi con iCloud.
+features_title: Altri modi per aprire una chat
+features:
+  - title: Incolla un numero sconosciuto
+    body: Copia un numero dal registro chiamate o da un’altra app. Incollalo nel tastierino, controlla il prefisso internazionale e apri la chat.
+  - title: Scansiona un numero di telefono
+    body: Inquadra un biglietto da visita o un cartello con la fotocamera, oppure seleziona una foto. Se compaiono più numeri, scegli quello che ti interessa.
+  - title: Ritrova i numeri in Recenti
+    body: Assegna un soprannome a un numero e ritrovalo in seguito per numero o soprannome, senza aggiungerlo a Contatti.
+  - title: Condividi il tuo numero tramite link o codice QR
+    body: Crea un link o un codice QR per ricevere messaggi su WhatsApp. Puoi includere un messaggio iniziale.
+independence: Click to Chat è un’app indipendente di Cazalla Squared. Non è un’app ufficiale di WhatsApp o Meta e non è affiliata a nessuna delle due aziende.
+support_intro: Assistenza per aprire chat, scegliere un’app di messaggistica e gestire gli acquisti.
+privacy_intro: Come Click to Chat tratta i dati e come gestire le opzioni sulla privacy.

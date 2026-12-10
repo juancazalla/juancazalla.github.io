@@ -1,0 +1,25 @@
+brand: Click to Chat
+title: Click to Chat para iPhone e iPad
+navigation: { label: Navegação principal, support: Apoio, privacy: Privacidade, language: Escolher idioma, terms: Termos de utilização, contact: Contacto }
+headline: Abra uma conversa
+highlight: sem guardar o número.
+intro: Introduza, cole ou digitalize um número e abra a conversa em Mensagens da Apple, WhatsApp, WhatsApp Business ou Telegram. Se quiser, prepare a mensagem antes de continuar.
+download: Descarregar na App Store
+help_link: Como abrir uma conversa
+dialer_alt: Teclado de marcação com um número pronto a abrir uma conversa
+messages_alt: Ecrã de mensagens rápidas com vários textos guardados
+messages_title: Tenha à mão as mensagens que mais usa
+messages_intro: Guarde uma resposta habitual, um lembrete de marcação ou um aviso de entrega. Escolha o texto ao abrir a conversa, ajuste-o se for preciso e sincronize as mensagens rápidas com iCloud.
+features_title: Mais formas de iniciar uma conversa
+features:
+  - title: Cole um número desconhecido
+    body: Copie um número do histórico de chamadas ou de outra aplicação. Cole-o no teclado, confirme o indicativo do país e abra a conversa.
+  - title: Digitalize um número de telefone
+    body: Aponte a câmara para um cartão ou um cartaz, ou selecione uma fotografia. Se aparecerem vários números, escolha o que quer usar.
+  - title: Volte a encontrar números em Recentes
+    body: Dê uma alcunha a um número e encontre-o mais tarde pelo número ou pela alcunha, sem o adicionar aos Contactos.
+  - title: Partilhe o seu número por ligação ou código QR
+    body: Crie uma ligação ou um código QR para que lhe possam escrever pelo WhatsApp. Pode incluir uma mensagem inicial.
+independence: Click to Chat é uma aplicação independente da Cazalla Squared. Não é uma aplicação oficial do WhatsApp ou da Meta e não tem qualquer afiliação a estas empresas.
+support_intro: Ajuda para abrir conversas, escolher uma aplicação de mensagens e gerir compras.
+privacy_intro: Como o Click to Chat trata os dados e como exercer as suas opções de privacidade.

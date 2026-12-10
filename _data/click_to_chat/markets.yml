@@ -1,0 +1,16 @@
+es-es: { name: Español (España), copy: es, badge: es-es }
+es-mx: { name: Español (México), copy: es, badge: es-mx }
+en-us: { name: English (US), copy: en, badge: en-us }
+en-au: { name: English (Australia), copy: en, badge: en-us }
+en-ca: { name: English (Canada), copy: en, badge: en-us }
+en-gb: { name: English (UK), copy: en, badge: en-us }
+ar-sa: { name: العربية (السعودية), copy: ar, badge: en-us, dir: rtl }
+de-de: { name: Deutsch, copy: de, badge: de-de }
+fr-fr: { name: Français (France), copy: fr, badge: fr-fr }
+fr-ca: { name: Français (Canada), copy: fr, badge: fr-fr }
+id: { name: Bahasa Indonesia, copy: id, badge: id-id }
+it: { name: Italiano, copy: it, badge: it-it }
+nl-nl: { name: Nederlands, copy: nl, badge: nl-nl }
+pt-br: { name: Português (Brasil), copy: pt-br, badge: pt-br }
+pt-pt: { name: Português (Portugal), copy: pt-pt, badge: pt-pt }
+tr: { name: Türkçe, copy: tr, badge: tr-tr }

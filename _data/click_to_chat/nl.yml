@@ -1,0 +1,25 @@
+brand: Click to Chat
+title: Click to Chat voor iPhone en iPad
+navigation: { label: Hoofdnavigatie, support: Ondersteuning, privacy: Privacy, language: Taal kiezen, terms: Gebruiksvoorwaarden, contact: Contact }
+headline: Start een chat
+highlight: zonder het nummer op te slaan.
+intro: Typ, plak of scan een nummer en open een chat in Berichten van Apple, WhatsApp, WhatsApp Business of Telegram. Je kunt je bericht alvast opstellen.
+download: Download in de App Store
+help_link: Zo start je een chat
+dialer_alt: Toetsenblok met een telefoonnummer waarmee je een chat kunt openen
+messages_alt: Scherm met meerdere opgeslagen snelle berichten
+messages_title: Houd veelgebruikte berichten bij de hand
+messages_intro: Bewaar een antwoord dat je vaak stuurt, een afspraakherinnering of een bezorgmelding. Kies de tekst als je de chat opent, pas hem zo nodig aan en synchroniseer je snelle berichten met iCloud.
+features_title: Meer manieren om te chatten
+features:
+  - title: Plak een onbekend nummer
+    body: Kopieer een nummer uit je oproepgeschiedenis of uit een andere app. Plak het op het toetsenblok, controleer het landnummer en open de chat.
+  - title: Scan een telefoonnummer
+    body: Richt de camera op een kaartje of bord, of selecteer een foto. Zie je meerdere nummers, kies dan het gewenste nummer.
+  - title: Vind nummers terug bij Recent
+    body: Geef een nummer een bijnaam en vind het later terug op nummer of bijnaam, zonder het aan Contacten toe te voegen.
+  - title: Deel je nummer via een link of QR-code
+    body: Maak een link of QR-code zodat mensen je via WhatsApp kunnen bereiken. Je kunt een openingsbericht toevoegen.
+independence: Click to Chat is een onafhankelijke app van Cazalla Squared. Het is geen officiële app van WhatsApp of Meta en is niet gelieerd aan deze bedrijven.
+support_intro: Hulp bij het openen van chats, het kiezen van een berichtenapp en het beheren van aankopen.
+privacy_intro: Hoe Click to Chat gegevens verwerkt en welke privacykeuzes je hebt.

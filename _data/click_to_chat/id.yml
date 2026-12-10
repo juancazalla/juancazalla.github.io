@@ -1,0 +1,25 @@
+brand: Click to Chat
+title: Click to Chat untuk iPhone dan iPad
+navigation: { label: Navigasi utama, support: Dukungan, privacy: Privasi, language: Pilih bahasa, terms: Ketentuan Penggunaan, contact: Kontak }
+headline: Mulai chat
+highlight: tanpa menyimpan nomor.
+intro: Ketik, tempel, atau pindai nomor, lalu buka chat di Pesan Apple, WhatsApp, WhatsApp Business, atau Telegram. Anda bisa menyiapkan pesan terlebih dahulu.
+download: Unduh di App Store
+help_link: Cara memulai chat
+dialer_alt: Papan tombol dengan nomor telepon yang siap digunakan untuk membuka chat
+messages_alt: Layar Pesan Cepat dengan beberapa pesan tersimpan
+messages_title: Siapkan pesan yang sering Anda kirim
+messages_intro: Simpan balasan yang sering dikirim, pengingat janji temu, atau kabar pengiriman. Pilih teks saat membuka chat, sesuaikan bila perlu, dan sinkronkan pesan cepat dengan iCloud.
+features_title: Cara lain untuk memulai chat
+features:
+  - title: Tempel nomor yang tidak dikenal
+    body: Salin nomor dari riwayat panggilan atau app lain. Tempelkan ke papan tombol, periksa kode negara, lalu buka chat.
+  - title: Pindai nomor telepon
+    body: Arahkan kamera ke kartu atau papan pengumuman, atau pilih foto. Jika ada beberapa nomor, pilih yang ingin digunakan.
+  - title: Temukan lagi nomor di Terbaru
+    body: Beri nama panggilan pada nomor lalu temukan kembali dengan nomor atau nama panggilan, tanpa menambahkannya ke Kontak.
+  - title: Bagikan nomor lewat tautan atau kode QR
+    body: Buat tautan atau kode QR agar orang lain dapat menghubungi Anda di WhatsApp. Anda bisa menyertakan pesan pembuka.
+independence: Click to Chat adalah app independen dari Cazalla Squared. Ini bukan app resmi WhatsApp atau Meta dan tidak berafiliasi dengan kedua perusahaan tersebut.
+support_intro: Bantuan untuk membuka chat, memilih app perpesanan, dan mengelola pembelian.
+privacy_intro: Cara Click to Chat memproses data dan cara menggunakan pilihan privasi Anda.

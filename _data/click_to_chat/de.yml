@@ -1,0 +1,25 @@
+brand: Click to Chat
+title: Click to Chat für iPhone und iPad
+navigation: { label: Hauptnavigation, support: Support, privacy: Datenschutz, language: Sprache auswählen, terms: Nutzungsbedingungen, contact: Kontakt }
+headline: Starte einen Chat,
+highlight: ohne die Nummer zu speichern.
+intro: Gib eine Nummer ein, füge sie ein oder scanne sie und öffne den Chat in Apple Nachrichten, WhatsApp, WhatsApp Business oder Telegram. Auf Wunsch kannst du die Nachricht vorab schreiben.
+download: Laden im App Store
+help_link: So startest du einen Chat
+dialer_alt: Wähltastatur mit einer Telefonnummer, mit der sich ein Chat öffnen lässt
+messages_alt: Schnellnachrichten mit mehreren gespeicherten Texten
+messages_title: Häufige Nachrichten griffbereit
+messages_intro: Speichere eine häufige Antwort, eine Terminerinnerung oder einen Lieferhinweis. Wähle den Text beim Öffnen eines Chats aus, passe ihn bei Bedarf an und synchronisiere deine Schnellnachrichten mit iCloud.
+features_title: Weitere Wege zum Chat
+features:
+  - title: Eine unbekannte Nummer einfügen
+    body: Kopiere eine Nummer aus der Anrufliste oder einer anderen App. Füge sie ein, prüfe die Ländervorwahl und öffne den Chat.
+  - title: Eine Telefonnummer scannen
+    body: Richte die Kamera auf eine Karte oder ein Schild oder wähle ein Foto aus. Werden mehrere Nummern erkannt, suchst du die gewünschte aus.
+  - title: Nummern unter „Zuletzt“ finden
+    body: Gib einer Nummer einen Spitznamen und finde sie später über die Nummer oder den Namen, ohne sie zu Kontakten hinzuzufügen.
+  - title: Deine Nummer per Link oder QR-Code teilen
+    body: Erstelle einen WhatsApp-Link oder QR-Code, über den andere dir schreiben können. Auf Wunsch kannst du einen Nachrichtentext vorgeben.
+independence: Click to Chat ist eine unabhängige App von Cazalla Squared. Sie ist keine offizielle App von WhatsApp oder Meta und mit keinem der Unternehmen verbunden.
+support_intro: Hilfe beim Öffnen von Chats, bei der Wahl der Nachrichten-App und bei der Verwaltung von Käufen.
+privacy_intro: Wie Click to Chat Daten verarbeitet und welche Datenschutzoptionen du hast.

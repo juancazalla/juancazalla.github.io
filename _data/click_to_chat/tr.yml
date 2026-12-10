@@ -1,0 +1,25 @@
+brand: Click to Chat
+title: iPhone ve iPad için Click to Chat
+navigation: { label: Ana gezinme, support: Destek, privacy: Gizlilik, language: Dil seçin, terms: Kullanım Koşulları, contact: İletişim }
+headline: Numara kaydetmeden
+highlight: sohbet başlatın.
+intro: Bir numara girin, yapıştırın veya tarayın ve Apple Mesajlar, WhatsApp, WhatsApp Business ya da Telegram’da sohbeti açın. İsterseniz mesajı önceden hazırlayın.
+download: App Store’dan indirin
+help_link: Sohbet nasıl başlatılır?
+dialer_alt: Sohbet başlatmaya hazır bir telefon numarası gösteren tuş takımı
+messages_alt: Birkaç kayıtlı metin içeren Hızlı Mesajlar ekranı
+messages_title: Sık kullandığınız mesajlar elinizin altında olsun
+messages_intro: Sık gönderdiğiniz bir yanıtı, randevu hatırlatmasını veya teslimat bildirimini kaydedin. Sohbeti açarken metni seçin, gerekiyorsa düzenleyin ve hızlı mesajlarınızı iCloud ile eşzamanlayın.
+features_title: Sohbet başlatmanın başka yolları
+features:
+  - title: Bilinmeyen bir numarayı yapıştırın
+    body: Arama geçmişinden veya başka bir uygulamadan numarayı kopyalayın. Tuş takımına yapıştırın, ülke kodunu kontrol edin ve sohbeti açın.
+  - title: Telefon numarası tarayın
+    body: Kamerayı bir kart veya tabelaya tutun ya da bir fotoğraf seçin. Birden fazla numara görünürse kullanmak istediğinizi seçin.
+  - title: Numaraları Son Aramalar’da bulun
+    body: Bir numaraya takma ad verin ve Kişiler’e eklemeden daha sonra numarayla veya takma adla bulun.
+  - title: Numaranızı bağlantı veya QR koduyla paylaşın
+    body: İnsanların size WhatsApp’tan yazabilmesi için bir bağlantı veya QR kodu oluşturun. İsterseniz bir başlangıç mesajı ekleyin.
+independence: Click to Chat, Cazalla Squared’in bağımsız uygulamasıdır. WhatsApp veya Meta’nın resmî uygulaması değildir ve bu şirketlerle bağlantısı yoktur.
+support_intro: Sohbet açma, mesajlaşma uygulaması seçme ve satın alımları yönetme hakkında yardım.
+privacy_intro: Click to Chat’in verileri nasıl işlediği ve gizlilik tercihlerinizi nasıl kullanabileceğiniz.

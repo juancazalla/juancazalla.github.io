@@ -1,0 +1,25 @@
+brand: Click to Chat
+title: Click to Chat pour iPhone et iPad
+navigation: { label: Navigation principale, support: Assistance, privacy: Confidentialité, language: Choisir la langue, terms: Conditions d’utilisation, contact: Contact }
+headline: Lancez une discussion
+highlight: sans enregistrer le numéro.
+intro: Saisissez, collez ou scannez un numéro, puis ouvrez la discussion dans Messages d’Apple, WhatsApp, WhatsApp Business ou Telegram. Vous pouvez préparer votre message à l’avance.
+download: Télécharger dans l’App Store
+help_link: Comment lancer une discussion
+dialer_alt: Clavier de numérotation avec un numéro prêt à lancer une discussion
+messages_alt: Écran des messages rapides avec plusieurs textes enregistrés
+messages_title: Gardez vos messages habituels à portée de main
+messages_intro: Enregistrez une réponse fréquente, un rappel de rendez-vous ou un avis de livraison. Sélectionnez votre texte à l’ouverture de la discussion, adaptez-le au besoin et synchronisez vos messages rapides avec iCloud.
+features_title: D’autres façons de lancer une discussion
+features:
+  - title: Collez un numéro inconnu
+    body: Copiez un numéro de votre journal d’appels ou d’une autre app. Collez-le sur le clavier, vérifiez l’indicatif du pays et ouvrez la discussion.
+  - title: Scannez un numéro de téléphone
+    body: Visez une carte ou un panneau avec l’appareil photo, ou choisissez une photo. Si plusieurs numéros apparaissent, sélectionnez celui qui vous intéresse.
+  - title: Retrouvez vos numéros dans Récents
+    body: Donnez un surnom à un numéro et retrouvez-le plus tard par numéro ou par surnom, sans l’ajouter à Contacts.
+  - title: Partagez votre numéro par lien ou code QR
+    body: Créez un lien ou un code QR pour que l’on puisse vous écrire sur WhatsApp. Vous pouvez y ajouter un premier message.
+independence: Click to Chat est une app indépendante de Cazalla Squared. Ce n’est pas une app officielle de WhatsApp ou de Meta et elle n’est affiliée à aucune de ces entreprises.
+support_intro: Aide pour lancer une discussion, choisir une app de messagerie et gérer vos achats.
+privacy_intro: Comment Click to Chat traite les données et comment exercer vos choix en matière de confidentialité.
