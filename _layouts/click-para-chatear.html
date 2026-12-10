@@ -8,18 +8,20 @@
   <link rel="icon" href="{{ '/click-para-chatear/icono.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/click-para-chatear/estilos.css' | relative_url }}">
 </head>
-<body>
-  <header class="site-header shell">
-    <a class="brand" href="{{ '/click-para-chatear/' | relative_url }}">
-      <img src="{{ '/click-para-chatear/icono.png' | relative_url }}" width="40" height="40" alt="">
-      Click para Chatear
-    </a>
-    <nav aria-label="Navegación principal" class="site-nav">
-      <a href="{{ '/click-para-chatear/soporte/' | relative_url }}"{% if page.url == '/click-para-chatear/soporte/' %} aria-current="page"{% endif %}>Soporte</a>
-      <a href="{{ '/click-para-chatear/privacidad/' | relative_url }}"{% if page.url == '/click-para-chatear/privacidad/' %} aria-current="page"{% endif %}>Privacidad</a>
-    </nav>
+<body{% if page.landing %} class="landing-page"{% endif %}>
+  <header class="header-bar">
+    <div class="site-header shell">
+      <a class="brand" href="{{ '/click-para-chatear/' | relative_url }}">
+        <img src="{{ '/click-para-chatear/icono.png' | relative_url }}" width="50" height="50" alt="">
+        Click para Chatear
+      </a>
+      <nav aria-label="Navegación principal" class="site-nav">
+        <a href="{{ '/click-para-chatear/soporte/' | relative_url }}"{% if page.url == '/click-para-chatear/soporte/' %} aria-current="page"{% endif %}>Soporte</a>
+        <a href="{{ '/click-para-chatear/privacidad/' | relative_url }}"{% if page.url == '/click-para-chatear/privacidad/' %} aria-current="page"{% endif %}>Privacidad</a>
+      </nav>
+    </div>
   </header>
-  <main class="shell{% unless page.landing %} article{% endunless %}">
+  <main{% unless page.landing %} class="shell article"{% endunless %}>
     {{ content }}
   </main>
   <footer class="site-footer shell">
