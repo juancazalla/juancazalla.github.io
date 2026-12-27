@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#122841">
+  <meta name="description" content="A time trial in Pip &amp; the Cloudwheel. Open the course in the game and challenge a friend to beat your time.">
+  <meta property="og:title" content="Pip &amp; the Cloudwheel">
+  <meta property="og:description" content="Can you beat my time?">
+  <meta property="og:image" content="https://juancazalla.github.io/pip-cloudwheel/r/preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Pip &amp; the Cloudwheel</title>
+  <link rel="icon" href="../privacy/pip.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="courses.js"></script>
+  <script defer src="race.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="logo.webp" width="536" height="299" alt="Pip &amp; the Cloudwheel">
+    </header>
+    <article aria-live="polite">
+      <div id="landscape" hidden></div>
+      <div class="paper">
+        <p id="level" hidden></p>
+        <h1 id="title">Pip &amp; the Cloudwheel</h1>
+        <p id="question"></p>
+        <div class="time" hidden>
+          <svg width="37" height="44" viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true">
+            <circle cx="20" cy="26" r="16.5"/>
+            <path d="M15 3h10M20 3v6m12 4 3-4M20 16v10l6 4"/>
+          </svg>
+          <bdi dir="ltr" id="time"></bdi>
+        </div>
+        <div id="action" hidden>
+          <a id="open" rel="noreferrer">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4c0-1.6 1.5-2.2 2.9-1.4l13 7.8c1.4.8 1.4 2.4 0 3.2l-13 7.8C6.5 22.2 5 21.6 5 20Z"/></svg>
+            <span id="button"></span>
+          </a>
+        </div>
+        <noscript>Open this link with JavaScript enabled to see the challenge.</noscript>
+      </div>
+    </article>
+    <p id="help"></p>
+    <footer>
+      <select aria-label="Language" id="language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="es-419">Español (Latinoamérica)</option>
+        <option value="pt-BR">Português (Brasil)</option>
+        <option value="pt-PT">Português (Portugal)</option>
+        <option value="de">Deutsch</option>
+        <option value="ar">العربية</option>
+        <option value="fr">Français</option>
+        <option value="id">Indonesia</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="tr">Türkçe</option>
+      </select>
+    </footer>
+  </main>
+</body>
+</html>
