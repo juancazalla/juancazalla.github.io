@@ -1,0 +1,26 @@
+{
+  "slogan": [
+    "Un messaggio.",
+    "Tanti saluti."
+  ],
+  "support": "Assistenza",
+  "privacy": "Privacy",
+  "language": "Lingua",
+  "how": "Come funziona",
+  "helpTitle": "Assistenza per HeyMany",
+  "helpIntro": "Qui trovi le risposte alle domande più comuni. Se ci scrivi, indica la versione di iOS, quella dell’app, il canale e cosa è successo. Ometti i messaggi privati e i dati dei tuoi contatti.",
+  "questions": [
+    "Cosa posso inviare gratis?",
+    "Come configuro l’invio automatico?",
+    "Quali app posso usare?",
+    "Come importo una lista?",
+    "Come gestisco Pro?",
+    "Cosa faccio se la verifica della connessione non riesce?"
+  ],
+  "test": "Verifica che l’app Comandi Rapidi di Apple sia installata. Aggiungi il comando da HeyMany, mantieni il nome originale e riprova. La verifica chiede solo il numero di versione, senza leggere i contatti né inviare messaggi.",
+  "contact": "Contatta l’assistenza",
+  "hostingTitle": "Sito e assistenza",
+  "hosting": "GitHub Pages ospita questo sito e registra gli indirizzi IP per motivi di sicurezza. Se ci scrivi, utilizziamo il tuo indirizzo email e le informazioni fornite per risponderti. Evita di includere dati personali di altre persone.",
+  "tip": "Inizia con una prova usando i tuoi dati.",
+  "caption": "Conversazioni individuali"
+}

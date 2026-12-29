@@ -1,0 +1,26 @@
+{
+  "slogan": [
+    "Uma mensagem.",
+    "Muitos olás."
+  ],
+  "support": "Suporte",
+  "privacy": "Privacidade",
+  "language": "Idioma",
+  "how": "Como funciona",
+  "helpTitle": "Ajuda com o HeyMany",
+  "helpIntro": "Confira as perguntas frequentes. Se precisar de ajuda, informe as versões do iOS e do app, o canal e o que aconteceu. Evite incluir mensagens particulares ou dados dos seus contatos.",
+  "questions": [
+    "O que posso enviar de graça?",
+    "Como configurar o envio automático?",
+    "Quais apps posso usar?",
+    "Como importar uma lista?",
+    "Como gerenciar o Pro?",
+    "E se o teste de conexão falhar?"
+  ],
+  "test": "Veja se o app Atalhos da Apple está instalado. Adicione o atalho no HeyMany, mantenha o nome original e teste a conexão de novo. O teste verifica apenas a versão, sem ler contatos nem enviar mensagens.",
+  "contact": "Falar com o suporte",
+  "hostingTitle": "Site e suporte",
+  "hosting": "O GitHub Pages hospeda este site e registra endereços IP por segurança. Se você nos enviar um e-mail, usaremos seu endereço e as informações fornecidas para responder à solicitação. Evite incluir dados pessoais de outras pessoas.",
+  "tip": "Faça o primeiro teste com seus próprios dados.",
+  "caption": "Conversas individuais"
+}

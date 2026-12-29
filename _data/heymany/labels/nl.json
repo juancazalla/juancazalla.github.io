@@ -1,0 +1,26 @@
+{
+  "slogan": [
+    "Eén bericht.",
+    "Vele groeten."
+  ],
+  "support": "Ondersteuning",
+  "privacy": "Privacy",
+  "language": "Taal",
+  "how": "Zo werkt het",
+  "helpTitle": "Hulp bij HeyMany",
+  "helpIntro": "Hier vindt u antwoorden op veelgestelde vragen. Vermeld in uw e-mail de iOS- en appversie, het kanaal en wat er gebeurde. Laat privéberichten en gegevens van uw contacten weg.",
+  "questions": [
+    "Wat kan ik gratis versturen?",
+    "Hoe stel ik automatisch versturen in?",
+    "Welke apps kan ik gebruiken?",
+    "Hoe importeer ik een lijst?",
+    "Hoe beheer ik Pro?",
+    "Wat als de verbindingscontrole mislukt?"
+  ],
+  "test": "Controleer of de app Opdrachten van Apple is geïnstalleerd. Voeg de opdracht toe vanuit HeyMany, behoud de oorspronkelijke naam en controleer de verbinding opnieuw. De controle vraagt alleen de versie op en leest geen contacten of verstuurt geen berichten.",
+  "contact": "Neem contact op",
+  "hostingTitle": "Website en ondersteuning",
+  "hosting": "GitHub Pages host deze site en registreert om veiligheidsredenen IP-adressen. Als u ons mailt, gebruiken wij uw adres en de verstrekte gegevens om uw vraag te beantwoorden. Laat persoonsgegevens van anderen weg.",
+  "tip": "Probeer het eerst met uw eigen gegevens.",
+  "caption": "Afzonderlijke gesprekken"
+}

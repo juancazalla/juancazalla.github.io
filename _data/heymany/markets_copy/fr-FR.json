@@ -1,0 +1,32 @@
+{
+  "lang": "fr",
+  "title": "HeyMany: Envoi groupé de SMS",
+  "intro": "Écrivez un message pour toute une liste. Avec HeyMany, chaque personne reçoit une version personnalisée et vous répond en privé dans l’application choisie. Aucun groupe à créer, aucune coordonnée à partager.",
+  "samples": [
+    {
+      "name": "Camille",
+      "body": "Bonjour Camille, à demain au studio à 9 h. Pouvez-vous me confirmer votre venue ?"
+    },
+    {
+      "name": "Léa",
+      "body": "Bonjour Léa, à demain au studio à 11 h. Pouvez-vous me confirmer votre venue ?"
+    }
+  ],
+  "steps": [
+    "Choisissez un canal, puis une liste existante ou quelques contacts. Vous pouvez aussi importer un fichier.",
+    "Rédigez le texte ou reprenez un modèle. Ajoutez une date, un nom ou un champ personnalisé, par exemple un numéro de table ou une référence de réservation.",
+    "Parcourez les messages, complétez les informations manquantes et vérifiez chaque numéro ou adresse."
+  ],
+  "plans": "L’envoi manuel est gratuit. Chaque brouillon s’ouvre dans l’application choisie pour que vous puissiez le relire et l’envoyer. La première campagne automatique est incluse sans abonnement. Les suivantes nécessitent Pro.",
+  "setup": "L’automatisation utilise Raccourcis d’Apple. Ajoutez le raccourci depuis les réglages, vérifiez la connexion et gardez votre iPhone actif pendant l’envoi. Réglez l’intervalle entre les messages, faites une pause et reprenez le moment venu. En cas de doute, consultez l’historique et l’application d’envoi avant de réessayer. Une action terminée ne confirme ni la réception ni la lecture.",
+  "channels": [
+    "WhatsApp propose les deux modes. WhatsApp Business fonctionne en mode manuel uniquement.",
+    "Pour automatiser Telegram, enregistrez chaque destinataire dans une fiche synchronisée avec un seul numéro.",
+    "Messages choisit iMessage, RCS ou SMS. Des frais d’opérateur peuvent s’appliquer.",
+    "L’envoi manuel utilise votre messagerie par défaut. L’envoi automatique d’e-mails requiert Mail d’Apple."
+  ],
+  "contacts": "Sélectionnez des personnes dans Contacts sur votre iPhone, saisissez leurs coordonnées, collez un tableau ou importez des fichiers CSV, TSV, TXT, vCard ou XLSX. Choisissez la feuille, associez les colonnes aux champs et précisez le pays des numéros locaux. Vérifiez les doublons et corrigez les coordonnées avant d’enregistrer la liste.",
+  "manage": "Pro est un abonnement mensuel ou annuel facultatif. Le prix s’affiche avant la confirmation. Apple débite votre compte à l’achat. L’abonnement se renouvelle automatiquement sauf résiliation au moins 24 heures avant la fin de la période en cours. Vous pouvez le gérer dans les réglages de votre compte Apple.",
+  "privacyTitle": "Politique de confidentialité de HeyMany",
+  "privacyIntro": "HeyMany est développée par Juan Cazalla Estrella. Cette politique explique quelles informations sont utilisées lorsque tu prépares et envoies des messages personnalisés."
+}

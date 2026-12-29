@@ -1,0 +1,26 @@
+{
+  "slogan": [
+    "Ein Text.",
+    "Viele Grüße."
+  ],
+  "support": "Support",
+  "privacy": "Datenschutz",
+  "language": "Sprache",
+  "how": "So geht’s",
+  "helpTitle": "Hilfe zu HeyMany",
+  "helpIntro": "Hier finden Sie Antworten auf häufige Fragen. Wenn Sie uns schreiben, nennen Sie bitte die iOS- und App-Version, den Kanal und den Ablauf. Lassen Sie private Nachrichten und Kontaktdaten weg.",
+  "questions": [
+    "Was ist kostenlos?",
+    "Wie richte ich den automatischen Versand ein?",
+    "Welche Apps kann ich verwenden?",
+    "Wie importiere ich eine Liste?",
+    "Wie verwalte ich Pro?",
+    "Was tun, wenn der Verbindungstest fehlschlägt?"
+  ],
+  "test": "Prüfen Sie, ob die App „Kurzbefehle“ von Apple installiert ist. Fügen Sie den Kurzbefehl aus HeyMany unter seinem ursprünglichen Namen hinzu und prüfen Sie die Verbindung erneut. Dabei wird nur die Version abgefragt. Es werden keine Kontakte gelesen oder Nachrichten versendet.",
+  "contact": "Support kontaktieren",
+  "hostingTitle": "Website und Support",
+  "hosting": "GitHub Pages stellt diese Website bereit und protokolliert IP-Adressen zu Sicherheitszwecken. Wenn Sie uns schreiben, verwenden wir Ihre E-Mail-Adresse und Ihre Angaben zur Bearbeitung Ihrer Anfrage. Bitte senden Sie keine persönlichen Daten anderer Personen.",
+  "tip": "Testen Sie es zuerst mit Ihren eigenen Daten.",
+  "caption": "Einzelne Gespräche"
+}

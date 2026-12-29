@@ -1,0 +1,32 @@
+{
+  "lang": "nl",
+  "title": "HeyMany: Groepsberichten",
+  "intro": "Schrijf één bericht voor uw hele lijst. Met HeyMany krijgt iedereen een persoonlijke versie en kan elke ontvanger u rechtstreeks antwoorden. Er ontstaat geen groepsgesprek en niemand ziet de nummers van anderen.",
+  "samples": [
+    {
+      "name": "Noor",
+      "body": "Hallo Noor, we zien elkaar morgen om 9.00 uur in de studio. Komt dat nog uit?"
+    },
+    {
+      "name": "Sam",
+      "body": "Hallo Sam, we zien elkaar morgen om 11.00 uur in de studio. Komt dat nog uit?"
+    }
+  ],
+  "steps": [
+    "Kies een kanaal en een bewaarde lijst. U kunt ook losse contacten selecteren of een bestand importeren.",
+    "Schrijf een bericht of open een sjabloon. Voeg een naam, een datum of een eigen veld toe, bijvoorbeeld een lokaal of een reserveringsnummer.",
+    "Bekijk de tekst voor elke ontvanger. Vul ontbrekende gegevens in en controleer de telefoonnummers of e-mailadressen."
+  ],
+  "plans": "Handmatig versturen is gratis. Elk concept wordt in de gekozen app geopend, zodat u het zelf kunt controleren en versturen. De eerste automatische campagne is inbegrepen zonder abonnement. Voor volgende automatische campagnes hebt u Pro nodig.",
+  "setup": "Automatisch versturen werkt met de app Opdrachten van Apple. Voeg de opdracht toe via de instellingen en controleer de verbinding. Houd uw iPhone actief tijdens het versturen. Stel de tijd tussen berichten in, onderbreek de campagne en ga later verder. Bekijk bij twijfel de geschiedenis en de gekozen app voordat u het opnieuw probeert. Een voltooide actie betekent niet dat het bericht is bezorgd of gelezen.",
+  "channels": [
+    "WhatsApp ondersteunt beide manieren. Met WhatsApp Business verstuurt u alleen handmatig.",
+    "Voor automatisch versturen via Telegram hebt u per persoon een gesynchroniseerd contact met één telefoonnummer nodig.",
+    "Berichten kiest iMessage, RCS of sms. Uw aanbieder kan kosten in rekening brengen.",
+    "Voor handmatige e-mail gebruikt u uw standaardapp. Voor automatische e-mail is Apple Mail nodig."
+  ],
+  "contacts": "Kies mensen uit Contacten op uw iPhone, voer de gegevens zelf in, plak een tabel of importeer CSV-, TSV-, TXT-, vCard- en XLSX-bestanden. Kies het werkblad, koppel kolommen aan velden en geef het land voor lokale nummers op. Bekijk dubbele vermeldingen en verbeter telefoonnummers en adressen voordat u de lijst bewaart.",
+  "manage": "Pro is een optioneel maand- of jaarabonnement. Apple toont de prijs voordat u de aankoop bevestigt en brengt het bedrag via uw Apple Account in rekening. Het abonnement wordt automatisch verlengd tenzij u minstens 24 uur voor het einde van de lopende periode opzegt. Beheer uw abonnement in uw accountinstellingen.",
+  "privacyTitle": "Privacybeleid van HeyMany",
+  "privacyIntro": "Juan Cazalla Estrella ontwikkelt HeyMany. Hier leest u welke gegevens worden gebruikt als u persoonlijke berichten maakt en verstuurt."
+}

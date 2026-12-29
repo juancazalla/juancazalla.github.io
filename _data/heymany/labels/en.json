@@ -1,0 +1,26 @@
+{
+  "slogan": [
+    "One message.",
+    "Many hellos."
+  ],
+  "support": "Support",
+  "privacy": "Privacy",
+  "language": "Language",
+  "how": "How it works",
+  "helpTitle": "Get help with HeyMany",
+  "helpIntro": "Here are the answers to common questions. If you need a hand, email us with your iOS and app versions, the channel and what happened. Leave out personal messages and contact details.",
+  "questions": [
+    "What can I send for free?",
+    "How do I set up automatic sending?",
+    "Which apps can I use?",
+    "How do I import a list?",
+    "How do I manage Pro?",
+    "What if the connection check fails?"
+  ],
+  "test": "Make sure Apple Shortcuts is installed. Add the shortcut from HeyMany, keep its original name and run the connection check again. It checks the version without reading contacts or sending messages.",
+  "contact": "Contact support",
+  "hostingTitle": "Website and support",
+  "hosting": "GitHub Pages hosts this website and logs IP addresses for security. If you email us, we use your address and the information you provide to respond to your request. Please leave other people’s personal details out of your email.",
+  "tip": "Try it with your own details first.",
+  "caption": "Separate conversations"
+}

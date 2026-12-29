@@ -1,0 +1,26 @@
+{
+  "slogan": [
+    "Tek mesaj.",
+    "Pek çok merhaba."
+  ],
+  "support": "Destek",
+  "privacy": "Gizlilik",
+  "language": "Dil",
+  "how": "Nasıl çalışır?",
+  "helpTitle": "HeyMany desteği",
+  "helpIntro": "Sık sorulan soruların yanıtlarını burada bulabilirsiniz. Bize yazarken iOS ve uygulama sürümlerini, kanalı ve neler olduğunu belirtin. Özel mesajlarınızı veya kişilerinizin bilgilerini paylaşmayın.",
+  "questions": [
+    "Neleri ücretsiz gönderebilirim?",
+    "Otomatik gönderimi nasıl ayarlarım?",
+    "Hangi uygulamaları kullanabilirim?",
+    "Bir listeyi nasıl içe aktarırım?",
+    "Pro’yu nasıl yönetirim?",
+    "Bağlantı denetimi başarısız olursa ne yapmalıyım?"
+  ],
+  "test": "Apple’ın Kestirmeler uygulamasının yüklü olduğundan emin olun. Kestirmeyi HeyMany’den ekleyin, adını değiştirmeyin ve bağlantıyı tekrar denetleyin. Denetim yalnızca sürüm numarasını ister. Kişileri okumaz ve mesaj göndermez.",
+  "contact": "Destek ekibine yazın",
+  "hostingTitle": "Web sitesi ve destek",
+  "hosting": "GitHub Pages bu siteyi barındırır ve güvenlik amacıyla IP adreslerini kaydeder. Bize yazdığınızda e-posta adresinizi ve verdiğiniz bilgileri isteğinizi yanıtlamak için kullanırız. Lütfen başkalarına ait kişisel bilgileri paylaşmayın.",
+  "tip": "Önce kendi bilgilerinizle deneyin.",
+  "caption": "Ayrı görüşmeler"
+}

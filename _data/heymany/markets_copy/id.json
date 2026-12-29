@@ -1,0 +1,32 @@
+{
+  "lang": "id",
+  "title": "HeyMany: Kirim Pesan Massal",
+  "intro": "Tulis satu pesan di HeyMany dan sesuaikan isinya untuk setiap orang dalam daftar. Setiap penerima mendapat pesan tersendiri dan bisa langsung membalas di aplikasi pilihan Anda. Nomor telepon penerima lain tetap pribadi.",
+  "samples": [
+    {
+      "name": "Rani",
+      "body": "Halo Rani, sampai jumpa besok pukul 09.00 di studio. Apakah waktunya masih sesuai?"
+    },
+    {
+      "name": "Budi",
+      "body": "Halo Budi, sampai jumpa besok pukul 11.00 di studio. Apakah waktunya masih sesuai?"
+    }
+  ],
+  "steps": [
+    "Pilih saluran dan daftar penerima yang tersimpan. Anda juga dapat memilih kontak satu per satu atau mengimpor file.",
+    "Tulis pesan baru atau gunakan templat. Sisipkan nama, tanggal, atau kolom khusus seperti nomor ruangan dan kode pemesanan.",
+    "Periksa isi pesan untuk setiap orang, lengkapi data yang belum terisi, lalu pastikan nomor telepon atau alamat email sudah benar."
+  ],
+  "plans": "Pengiriman manual gratis. Setiap draf dibuka di aplikasi pilihan Anda untuk diperiksa dan dikirim sendiri. Kampanye otomatis pertama dapat digunakan tanpa berlangganan. Kampanye otomatis berikutnya memerlukan Pro.",
+  "setup": "Pengiriman otomatis menggunakan aplikasi Pintasan dari Apple. Tambahkan pintasan melalui pengaturan HeyMany dan periksa koneksinya. Biarkan iPhone tetap aktif saat mengirim. Atur jeda antarpesan, hentikan sementara kampanye, lalu lanjutkan saat Anda siap. Jika hasilnya belum jelas, periksa riwayat dan aplikasi pengiriman sebelum mencoba lagi. Tindakan yang selesai tidak menjamin pesan telah diterima atau dibaca.",
+  "channels": [
+    "WhatsApp mendukung kedua cara pengiriman. WhatsApp Business hanya mendukung pengiriman manual.",
+    "Untuk Telegram otomatis, simpan setiap penerima sebagai kontak yang tersinkron dengan satu nomor telepon.",
+    "Pesan memilih iMessage, RCS, atau SMS. Biaya operator dapat berlaku.",
+    "Email manual memakai aplikasi default. Email otomatis memerlukan Mail dari Apple."
+  ],
+  "contacts": "Pilih orang dari Kontak di iPhone, ketik data secara manual, tempel tabel, atau impor file CSV, TSV, TXT, vCard, dan XLSX. Pilih lembar kerja, cocokkan kolom dengan informasi kontak, lalu tentukan negara untuk nomor lokal. Periksa data ganda dan perbaiki nomor atau alamat sebelum menyimpan.",
+  "manage": "Pro adalah langganan opsional bulanan atau tahunan. Harga ditampilkan sebelum pembelian. Akun Apple Anda ditagih saat pembelian dikonfirmasi. Langganan diperpanjang otomatis kecuali dibatalkan setidaknya 24 jam sebelum periode berakhir. Kelola atau batalkan langganan di pengaturan akun.",
+  "privacyTitle": "Kebijakan privasi HeyMany",
+  "privacyIntro": "HeyMany dikembangkan oleh Juan Cazalla Estrella. Kebijakan ini menjelaskan informasi yang digunakan saat Anda menyiapkan dan mengirim pesan yang disesuaikan untuk setiap orang."
+}

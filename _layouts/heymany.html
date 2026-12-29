@@ -1,0 +1,120 @@
+{%- assign catalog = site.data.heymany -%}
+{%- assign copy = catalog.markets_copy[page.locale] -%}
+{%- assign words = catalog.labels[copy.lang] -%}
+{%- assign root = '/heymany/' -%}
+{%- assign base = root | append: page.locale | downcase | append: '/' -%}
+{%- assign origin = 'https://juancazalla.github.io' -%}
+{%- assign email = 'cazallasquaredstudio@gmail.com' -%}
+{%- assign title = copy.title -%}
+{%- assign description = copy.intro -%}
+{%- assign suffix = '' -%}
+{%- if page.section == 'support' -%}
+  {%- assign title = words.helpTitle -%}
+  {%- assign description = words.helpIntro -%}
+  {%- assign suffix = 'support/' -%}
+{%- elsif page.section == 'privacy' -%}
+  {%- assign title = copy.privacyTitle -%}
+  {%- assign description = copy.privacyIntro -%}
+  {%- assign suffix = 'privacy/' -%}
+{%- endif -%}
+<!doctype html>
+<html lang="{{ page.locale }}"{% if copy.lang == 'ar' %} dir="rtl"{% endif %}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ title | escape }}</title>
+  <meta name="description" content="{{ description | escape }}">
+  <link rel="canonical" href="{{ origin }}{{ base }}{{ suffix }}">
+  <link rel="icon" href="{{ root }}icon.png">
+  <link rel="stylesheet" href="{{ root }}styles.css">
+  {% for market in catalog.markets -%}
+    <link rel="alternate" hreflang="{{ market[0] }}" href="{{ origin }}{{ root }}{{ market[0] | downcase }}/{{ suffix }}">
+  {% endfor -%}
+  <link rel="alternate" hreflang="x-default" href="{{ origin }}{{ root }}en-us/{{ suffix }}">
+</head>
+<body>
+  <header class="shell">
+    <a class="brand" dir="ltr" href="{{ base }}"><img src="{{ root }}icon.png" alt="" width="44" height="44">HeyMany</a>
+    <nav>
+      <a href="{{ base }}support/"{% if page.section == 'support' %} aria-current="page"{% endif %}>{{ words.support }}</a>
+      <a href="{{ base }}privacy/"{% if page.section == 'privacy' %} aria-current="page"{% endif %}>{{ words.privacy }}</a>
+    </nav>
+    <details class="picker">
+      <summary aria-label="{{ words.language | escape }} · {{ catalog.markets[page.locale] | escape }}">
+        <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        <span>{{ page.locale | upcase }}</span>
+      </summary>
+      <ul>
+        {% for market in catalog.markets %}
+          <li><a href="{{ root }}{{ market[0] | downcase }}/{{ suffix }}" hreflang="{{ market[0] }}" lang="{{ market[0] }}" dir="auto"{% if market[0] == page.locale %} aria-current="true"{% endif %}>{{ market[1] | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </details>
+  </header>
+  <main>
+    {% if page.section == 'home' %}
+    <div class="hero shell">
+      <div>
+        <h1>{{ words.slogan[0] | escape }} <span>{{ words.slogan[1] | escape }}</span></h1>
+        <p>{{ copy.intro | escape }}</p>
+        <a class="action" href="#how">{{ words.how }} <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure>
+        <figcaption>{{ words.caption | escape }}</figcaption>
+        {% for sample in copy.samples %}
+          <div class="message">
+            <div class="recipient"><span aria-hidden="true">{{ sample.name | slice: 0 }}</span>{{ sample.name }}</div>
+            <p>{{ sample.body | escape }}</p>
+          </div>
+        {% endfor %}
+      </figure>
+    </div>
+    <section class="guide shell" id="how">
+      <h2>{{ words.how }}</h2>
+      <ol>
+        {% for step in copy.steps %}<li>{{ step | escape }}</li>{% endfor %}
+      </ol>
+      <div class="plans"><div><h2>HeyMany Pro</h2><p>{{ copy.plans | escape }}</p></div><a class="action" href="{{ base }}support/">{{ words.support }} <span class="arrow" aria-hidden="true">→</span></a></div>
+    </section>
+    {% elsif page.section == 'support' %}
+    <div class="sheet help">
+      <h1>{{ words.helpTitle | escape }}</h1>
+      <p>{{ words.helpIntro | escape }}</p>
+      <a class="action" dir="ltr" href="mailto:{{ email }}?subject=HeyMany%20Support">{{ email }}</a>
+      <section class="faq">
+        {% for question in words.questions %}
+        <details{% if forloop.first %} open{% endif %}>
+          <summary>{{ question | escape }}</summary>
+          {% case forloop.index %}
+          {% when 1 %}<p>{{ copy.plans | escape }}</p>
+          {% when 2 %}<p>{{ copy.setup | escape }}</p><p>{{ words.tip }}</p>
+          {% when 3 %}<ul>{% for channel in copy.channels %}<li>{{ channel | escape }}</li>{% endfor %}</ul>
+          {% when 4 %}<p>{{ copy.contacts | escape }}</p>
+          {% when 5 %}<p>{{ copy.manage | escape }}</p><a href="https://apps.apple.com/account/subscriptions">HeyMany Pro · Apple</a>
+          {% when 6 %}<p>{{ words.test | escape }}</p>
+          {% endcase %}
+        </details>
+        {% endfor %}
+      </section>
+    </div>
+    {% else %}
+    <article class="sheet">
+      <h1>{{ copy.privacyTitle | escape }}</h1>
+      {% assign policy = 'heymany/' | append: copy.lang | append: '.md' %}
+      {% capture notice %}{% include {{ policy }} %}{% endcapture %}
+      {{ notice | markdownify }}
+      <h2>{{ words.hostingTitle }}</h2>
+      <p>{{ words.hosting | escape }}</p>
+      <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub · {{ words.privacy }}</a></p>
+    </article>
+    {% endif %}
+  </main>
+  <footer class="shell">
+    <a class="brand" href="{{ base }}" dir="ltr"><img width="30" height="30" src="{{ root }}icon.png" alt="">HeyMany</a>
+    <a href="mailto:{{ email }}?subject=HeyMany%20Support">{{ words.contact }}</a>
+    <a href="{{ base }}privacy/">{{ words.privacy }}</a>
+    <small dir="ltr">© 2026 Juan Cazalla Estrella</small>
+  </footer>
+</body>
+</html>

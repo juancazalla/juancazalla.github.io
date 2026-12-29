@@ -1,0 +1,32 @@
+{
+  "lang": "en",
+  "title": "HeyMany: Mass Text Message",
+  "intro": "Send a personal message to everyone on your list without starting a group chat. Write it once in HeyMany, add the details that change from person to person and preview exactly what each recipient will see. Everyone gets a separate message and can reply to you in the app you used.",
+  "samples": [
+    {
+      "name": "Alex",
+      "body": "Hi Alex, see you at the studio tomorrow at 9 AM. Can you confirm?"
+    },
+    {
+      "name": "Sam",
+      "body": "Hi Sam, see you at the studio tomorrow at 11 AM. Can you confirm?"
+    }
+  ],
+  "steps": [
+    "Choose a channel and pick a saved list, select individual contacts or import a file.",
+    "Write a new message or start with a template. Insert a first name, a date or your own field, such as a room number or a booking reference.",
+    "Review each copy. Fill in missing details and check the destinations before you start sending."
+  ],
+  "plans": "Send manually at no charge. Open each draft in the selected app, review it and send it yourself. Your first automatic campaign is included without a subscription. Further automatic campaigns require Pro.",
+  "setup": "Automatic sending uses Apple Shortcuts. Add the sending shortcut from Settings, check the connection and keep your iPhone active during the campaign. Set the interval between messages, pause when needed and resume from the campaign screen. Review the results before retrying an uncertain send. A completed action does not confirm delivery or a read receipt.",
+  "channels": [
+    "WhatsApp supports both sending modes. WhatsApp Business is manual only.",
+    "For automatic Telegram messages, save each recipient as a synced contact with a single phone number.",
+    "Messages chooses iMessage, RCS or SMS. Carrier charges may apply.",
+    "Use your default email app for manual drafts. Automatic email requires Apple Mail."
+  ],
+  "contacts": "Choose people from iPhone Contacts, enter details by hand, paste a table or import CSV, TSV, TXT, vCard or XLSX files. Select a worksheet, match the columns and review phone numbers, email addresses and duplicates before saving. Choose the country for local numbers and correct entries as you go.",
+  "manage": "Pro is an optional monthly or annual subscription. Apple displays the price before purchase and charges your Apple Account when you confirm. It renews automatically unless you cancel at least 24 hours before the end of the current period. Manage or cancel in your Apple Account settings.",
+  "privacyTitle": "HeyMany Privacy Policy",
+  "privacyIntro": "HeyMany is developed by Juan Cazalla Estrella. This policy explains the information used when you prepare and send personalized messages."
+}

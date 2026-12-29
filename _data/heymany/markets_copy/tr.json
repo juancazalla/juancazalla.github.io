@@ -1,0 +1,32 @@
+{
+  "lang": "tr",
+  "title": "HeyMany: Toplu SMS ve Mesaj",
+  "intro": "Grup sohbeti açmadan listenizdeki herkese kişisel bir mesaj gönderin. HeyMany ile metni bir kez yazın, kişiye göre değişen bilgileri ekleyin ve göndermeden önce her mesajı ayrı ayrı inceleyin. Alıcılar diğer kişilerin telefon numaralarını görmez. Yanıtlar, kullandığınız uygulamadaki bire bir sohbete gelir.",
+  "samples": [
+    {
+      "name": "Ece",
+      "body": "Merhaba Ece, yarın saat 09.00’da stüdyoda görüşmek üzere. Randevunuzu onaylar mısınız?"
+    },
+    {
+      "name": "Can",
+      "body": "Merhaba Can, yarın saat 11.00’de stüdyoda görüşmek üzere. Randevunuzu onaylar mısınız?"
+    }
+  ],
+  "steps": [
+    "Bir kanal seçin. Kayıtlı bir listeyi kullanın, kişileri tek tek seçin veya bir dosyadan içe aktarın.",
+    "Yeni bir mesaj yazın ya da bir şablon açın. Ad, tarih veya oda numarası ve rezervasyon kodu gibi özel alanlar ekleyin.",
+    "Her alıcı için hazırlanan metni gözden geçirin. Eksik bilgileri tamamlayın, telefon numaralarını ve e-posta adreslerini doğrulayın."
+  ],
+  "plans": "Elle gönderim ücretsizdir. Her taslak seçtiğiniz uygulamada açılır. Mesajı kontrol edip kendiniz gönderirsiniz. İlk otomatik kampanyanız için abonelik gerekmez. Sonraki otomatik kampanyalar Pro gerektirir.",
+  "setup": "Otomasyon için Apple’ın Kestirmeler uygulaması kullanılır. Ayarlardan kestirmeyi ekleyin ve bağlantıyı kontrol edin. Kampanya sırasında iPhone’unuzu etkin tutun. Mesajlar arasındaki süreyi belirleyin, gönderimi duraklatın ve daha sonra sürdürün. Emin olmadığınız bir gönderimi tekrarlamadan önce geçmişi ve gönderim uygulamasını kontrol edin. Bir işlemin tamamlanması mesajın teslim edildiğini veya okunduğunu göstermez.",
+  "channels": [
+    "WhatsApp her iki yöntemi de destekler. WhatsApp Business’ta yalnızca elle gönderim yapılır.",
+    "Telegram’da otomatik gönderim için her kişi tek numarayla kaydedilmiş ve eşzamanlanmış olmalıdır.",
+    "Mesajlar, iMessage, RCS veya SMS kullanır. Operatör ücreti uygulanabilir.",
+    "Elle e-posta gönderiminde saptanmış uygulama, otomatik gönderimde Apple Mail kullanılır."
+  ],
+  "contacts": "iPhone’unuzdaki Kişiler uygulamasından seçim yapın, bilgileri elle girin, bir tablo yapıştırın veya CSV, TSV, TXT, vCard ve XLSX dosyalarını içe aktarın. Çalışma sayfasını seçin, sütunları alanlarla eşleştirin ve yerel numaralar için ülkeyi belirtin. Kaydetmeden önce yinelenen kayıtları inceleyin ve hatalı bilgileri düzeltin.",
+  "manage": "Pro, aylık veya yıllık isteğe bağlı bir aboneliktir. Fiyat satın almadan önce gösterilir. Onay verdiğinizde ücret Apple Hesabınıza yansıtılır. Dönem bitmeden en az 24 saat önce iptal etmezseniz abonelik otomatik yenilenir. Aboneliğinizi hesap ayarlarından yönetebilir veya iptal edebilirsiniz.",
+  "privacyTitle": "HeyMany Gizlilik Politikası",
+  "privacyIntro": "HeyMany, Juan Cazalla Estrella tarafından geliştirilmiştir. Bu politika, kişiye özel mesajları hazırlarken ve gönderirken hangi bilgilerin kullanıldığını açıklar."
+}

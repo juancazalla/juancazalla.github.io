@@ -1,0 +1,32 @@
+{
+  "lang": "es",
+  "title": "HeyMany: Mensajes masivos",
+  "intro": "Envía mensajes personalizados a toda tu lista sin crear un chat grupal. Escribe una sola vez en HeyMany, agrega los datos de cada persona y revisa cómo quedará el mensaje antes de enviarlo. Cada quien recibe su propia copia y te puede contestar en privado desde la misma app.",
+  "samples": [
+    {
+      "name": "Sofía",
+      "body": "Hola, Sofía. Nos vemos mañana en el consultorio a las 9:00. ¿Me confirmas tu cita?"
+    },
+    {
+      "name": "Diego",
+      "body": "Hola, Diego. Nos vemos mañana en el consultorio a las 11:00. ¿Me confirmas tu cita?"
+    }
+  ],
+  "steps": [
+    "Elige el canal y los destinatarios. Usa una lista guardada, selecciona contactos individuales o importa un archivo.",
+    "Redacta tu mensaje o usa una plantilla. Agrega el nombre, la fecha o un campo personalizado, como el número de salón o la clave de una reservación.",
+    "Revisa el mensaje de cada persona, completa los datos que falten y comprueba el número de celular o el correo antes de iniciar el envío."
+  ],
+  "plans": "El envío manual es gratuito. Se abre un borrador en la aplicación elegida para revisarlo y enviarlo. La primera campaña automática está incluida sin suscripción. Para las siguientes se necesita Pro.",
+  "setup": "La automatización requiere Atajos de Apple. El atajo se instala desde Configuración y se comprueba la conexión antes de empezar. Conviene mantener el iPhone activo. Se puede elegir el intervalo entre mensajes, pausar la campaña y reanudarla después. El historial permite revisar cada intento antes de repetirlo. Una acción completada no confirma la entrega ni la lectura.",
+  "channels": [
+    "WhatsApp admite ambos modos. WhatsApp Business solo admite el envío manual.",
+    "La automatización de Telegram requiere un contacto sincronizado con un único número.",
+    "Mensajes elige entre iMessage, RCS y SMS. Tu operador puede aplicar cargos.",
+    "El correo manual usa la app predeterminada. El automático requiere Mail de Apple."
+  ],
+  "contacts": "Elige personas en Contactos del iPhone, agrégalas a mano, pega una tabla o importa archivos CSV, TSV, TXT, vCard y XLSX. En una hoja de cálculo puedes elegir la pestaña y las columnas, indicar el país de los números locales y corregir teléfonos, direcciones y duplicados antes de guardar.",
+  "manage": "Pro es una suscripción opcional mensual o anual. Apple muestra el precio antes de confirmar la compra y cobra el monto a la cuenta de Apple. Se renueva automáticamente salvo que se cancele al menos 24 horas antes del fin del periodo en curso. Se gestiona desde la configuración de tu cuenta.",
+  "privacyTitle": "Política de privacidad de HeyMany",
+  "privacyIntro": "Juan Cazalla Estrella desarrolla HeyMany. Esta política explica qué información se utiliza cuando preparas y envías mensajes personalizados."
+}

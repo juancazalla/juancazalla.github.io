@@ -1,0 +1,26 @@
+{
+  "slogan": [
+    "Un message.",
+    "Mille bonjours."
+  ],
+  "support": "Assistance",
+  "privacy": "Confidentialité",
+  "language": "Langue",
+  "how": "Mode d’emploi",
+  "helpTitle": "Besoin d’aide avec HeyMany ?",
+  "helpIntro": "Consultez les réponses aux questions fréquentes. Pour nous écrire, indiquez vos versions d’iOS et de l’app, le canal choisi et le problème rencontré. Évitez les messages privés et les coordonnées de vos contacts.",
+  "questions": [
+    "Que puis-je envoyer gratuitement ?",
+    "Comment configurer l’envoi automatique ?",
+    "Quelles applications puis-je utiliser ?",
+    "Comment importer une liste ?",
+    "Comment gérer Pro ?",
+    "Que faire si la vérification de la connexion échoue ?"
+  ],
+  "test": "Vérifiez que l’app Raccourcis d’Apple est installée. Ajoutez le raccourci depuis HeyMany, conservez son nom d’origine et relancez la vérification. Elle demande uniquement le numéro de version sans lire vos contacts ni envoyer de message.",
+  "contact": "Contacter l’assistance",
+  "hostingTitle": "Site web et assistance",
+  "hosting": "GitHub Pages héberge ce site et consigne les adresses IP à des fins de sécurité. Si vous nous écrivez, nous utilisons votre adresse et les informations fournies pour répondre à votre demande. Évitez d’inclure des données personnelles concernant des tiers.",
+  "tip": "Faites un premier essai avec vos propres coordonnées.",
+  "caption": "Conversations individuelles"
+}

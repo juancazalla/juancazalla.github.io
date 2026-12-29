@@ -1,0 +1,26 @@
+{
+  "slogan": [
+    "Satu pesan.",
+    "Banyak sapaan."
+  ],
+  "support": "Dukungan",
+  "privacy": "Privasi",
+  "language": "Bahasa",
+  "how": "Cara kerja",
+  "helpTitle": "Bantuan HeyMany",
+  "helpIntro": "Lihat jawaban atas pertanyaan umum di sini. Saat menghubungi kami, sertakan versi iOS dan aplikasi, saluran, serta apa yang terjadi. Jangan sertakan pesan pribadi atau data kontak Anda.",
+  "questions": [
+    "Apa saja yang bisa saya kirim secara gratis?",
+    "Bagaimana cara mengatur pengiriman otomatis?",
+    "Aplikasi apa saja yang bisa saya gunakan?",
+    "Bagaimana cara mengimpor daftar?",
+    "Bagaimana cara mengelola Pro?",
+    "Bagaimana jika pemeriksaan koneksi gagal?"
+  ],
+  "test": "Pastikan aplikasi Pintasan dari Apple sudah terpasang. Tambahkan pintasan dari HeyMany, pertahankan nama aslinya, lalu periksa koneksi lagi. Pemeriksaan hanya meminta nomor versi tanpa membaca kontak atau mengirim pesan.",
+  "contact": "Hubungi dukungan",
+  "hostingTitle": "Situs web dan dukungan",
+  "hosting": "GitHub Pages menyediakan layanan hosting situs ini dan mencatat alamat IP untuk keamanan. Jika Anda mengirim email, kami menggunakan alamat Anda dan informasi yang diberikan untuk menanggapi permintaan Anda. Jangan sertakan data pribadi orang lain.",
+  "tip": "Coba dahulu dengan data Anda sendiri.",
+  "caption": "Percakapan terpisah"
+}
