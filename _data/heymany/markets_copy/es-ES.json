@@ -18,12 +18,12 @@
     "Revisa la copia de cada destinatario, completa los datos pendientes y comprueba el teléfono o el correo antes de empezar."
   ],
   "plans": "El envío manual es gratuito. Se abre un borrador en la aplicación elegida para revisarlo y enviarlo. La primera campaña automática está incluida sin suscripción. Para las siguientes se necesita Pro.",
-  "setup": "Instala el atajo de Apple incluido en tu versión de HeyMany y comprueba la conexión en Ajustes → Atajo de envío. Con HeyMany v7, abre Ajustes → Automatización y elige para cada canal el modo de envío, la pausa entre personas (desde 3 segundos) y qué hacer si hay un error. Mantén el iPhone activo. Puedes pausar y reanudar la campaña. Revisa la conversación antes de repetir un envío. Una acción completada no confirma la entrega ni la lectura.",
+  "setup": "Instala el atajo de Apple incluido en tu versión de HeyMany y comprueba la conexión en Ajustes → Atajo de envío. Con HeyMany v1, abre Ajustes → Automatización y elige para cada canal el modo de envío, la pausa entre personas (desde 3 segundos) y qué hacer si hay un error. Mantén el iPhone activo. Puedes pausar y reanudar la campaña. Revisa la conversación antes de repetir un envío. Una acción completada no confirma la entrega ni la lectura.",
   "channels": [
     "WhatsApp admite ambos modos. WhatsApp Business solo admite el envío manual.",
     "La automatización de Telegram requiere un contacto sincronizado con un único número.",
-    "Mensajes elige entre iMessage, RCS, MMS y SMS. Con HeyMany v7 puedes automatizar el envío de hasta cinco fotos por persona. Se envía cada foto por separado y después el texto, si lo hay. Tu operador puede aplicar cargos.",
-    "Los borradores manuales se abren en tu app de correo predeterminada salvo que elijas un remitente. El envío automático y la selección de remitente requieren Mail de Apple. Con HeyMany v7, elige en «De» una dirección configurada en Mail y compruébala primero en un borrador manual."
+    "Mensajes elige entre iMessage, RCS, MMS y SMS. Con HeyMany v1 puedes automatizar el envío de hasta cinco fotos por persona. Se envía cada foto por separado y después el texto, si lo hay. Tu operador puede aplicar cargos.",
+    "Los borradores manuales se abren en tu app de correo predeterminada salvo que elijas un remitente. El envío automático y la selección de remitente requieren Mail de Apple. Con HeyMany v1, elige en «De» una dirección configurada en Mail y compruébala primero en un borrador manual."
   ],
   "contacts": "Es posible seleccionar personas de Contactos del iPhone, añadirlas a mano, pegar una tabla o importar archivos CSV, TSV, TXT, vCard y XLSX. Al abrir una hoja de cálculo se pueden elegir la pestaña y las columnas, indicar el país de los números locales y corregir teléfonos, direcciones y duplicados antes de guardar.",
   "manage": "Pro es una suscripción opcional mensual o anual. Apple muestra el precio antes de confirmar la compra y cobra el importe en la cuenta de Apple. Se renueva automáticamente salvo que se cancele al menos 24 horas antes del fin del periodo en curso. Se gestiona desde los ajustes de la cuenta.",

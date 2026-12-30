@@ -18,12 +18,12 @@
     "Periksa isi pesan untuk setiap orang, lengkapi data yang belum terisi, lalu pastikan nomor telepon atau alamat email sudah benar."
   ],
   "plans": "Pengiriman manual gratis. Setiap draf dibuka di aplikasi pilihan Anda untuk diperiksa dan dikirim sendiri. Kampanye otomatis pertama dapat digunakan tanpa berlangganan. Kampanye otomatis berikutnya memerlukan Pro.",
-  "setup": "Instal pintasan Apple yang disertakan dalam versi HeyMany Anda, lalu periksa koneksi di Pengaturan → Pintasan pengiriman. Dengan HeyMany v7, atur mode, jeda antarpenerima (mulai 3 detik), dan penanganan kesalahan untuk tiap saluran di Pengaturan → Otomatisasi. Biarkan iPhone tetap aktif. Anda dapat menjeda dan melanjutkan kampanye. Periksa percakapan sebelum mencoba kembali. Tindakan yang selesai tidak memastikan pesan telah diterima atau dibaca.",
+  "setup": "Instal pintasan Apple yang disertakan dalam versi HeyMany Anda, lalu periksa koneksi di Pengaturan → Pintasan pengiriman. Dengan HeyMany v1, atur mode, jeda antarpenerima (mulai 3 detik), dan penanganan kesalahan untuk tiap saluran di Pengaturan → Otomatisasi. Biarkan iPhone tetap aktif. Anda dapat menjeda dan melanjutkan kampanye. Periksa percakapan sebelum mencoba kembali. Tindakan yang selesai tidak memastikan pesan telah diterima atau dibaca.",
   "channels": [
     "WhatsApp mendukung kedua cara pengiriman. WhatsApp Business hanya mendukung pengiriman manual.",
     "Untuk Telegram otomatis, simpan setiap penerima sebagai kontak yang tersinkron dengan satu nomor telepon.",
-    "Pesan memilih iMessage, RCS, MMS, atau SMS. Dengan HeyMany v7, Anda dapat mengirim hingga lima foto per orang secara otomatis. Setiap foto dikirim terpisah, diikuti teks jika ada. Biaya operator mungkin berlaku.",
-    "Draf manual dibuka di aplikasi email default kecuali jika Anda memilih pengirim. Pengiriman otomatis dan pemilihan pengirim memerlukan Apple Mail. Dengan HeyMany v7, pilih alamat yang telah diatur di Mail pada kolom Dari dan periksa dahulu dalam draf manual."
+    "Pesan memilih iMessage, RCS, MMS, atau SMS. Dengan HeyMany v1, Anda dapat mengirim hingga lima foto per orang secara otomatis. Setiap foto dikirim terpisah, diikuti teks jika ada. Biaya operator mungkin berlaku.",
+    "Draf manual dibuka di aplikasi email default kecuali jika Anda memilih pengirim. Pengiriman otomatis dan pemilihan pengirim memerlukan Apple Mail. Dengan HeyMany v1, pilih alamat yang telah diatur di Mail pada kolom Dari dan periksa dahulu dalam draf manual."
   ],
   "contacts": "Pilih orang dari Kontak di iPhone, ketik data secara manual, tempel tabel, atau impor file CSV, TSV, TXT, vCard, dan XLSX. Pilih lembar kerja, cocokkan kolom dengan informasi kontak, lalu tentukan negara untuk nomor lokal. Periksa data ganda dan perbaiki nomor atau alamat sebelum menyimpan.",
   "manage": "Pro adalah langganan opsional bulanan atau tahunan. Harga ditampilkan sebelum pembelian. Akun Apple Anda ditagih saat pembelian dikonfirmasi. Langganan diperpanjang otomatis kecuali dibatalkan setidaknya 24 jam sebelum periode berakhir. Kelola atau batalkan langganan di pengaturan akun.",
