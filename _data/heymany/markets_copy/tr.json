@@ -18,12 +18,12 @@
     "Her alıcı için hazırlanan metni gözden geçirin. Eksik bilgileri tamamlayın, telefon numaralarını ve e-posta adreslerini doğrulayın."
   ],
   "plans": "Elle gönderim ücretsizdir. Her taslak seçtiğiniz uygulamada açılır. Mesajı kontrol edip kendiniz gönderirsiniz. İlk otomatik kampanyanız için abonelik gerekmez. Sonraki otomatik kampanyalar Pro gerektirir.",
-  "setup": "Otomasyon için Apple’ın Kestirmeler uygulaması kullanılır. Ayarlardan kestirmeyi ekleyin ve bağlantıyı kontrol edin. Kampanya sırasında iPhone’unuzu etkin tutun. Mesajlar arasındaki süreyi belirleyin, gönderimi duraklatın ve daha sonra sürdürün. Emin olmadığınız bir gönderimi tekrarlamadan önce geçmişi ve gönderim uygulamasını kontrol edin. Bir işlemin tamamlanması mesajın teslim edildiğini veya okunduğunu göstermez.",
+  "setup": "HeyMany sürümünüzdeki Apple kestirmesini yükleyin ve Ayarlar → Gönderim kestirmesi bölümünde bağlantıyı kontrol edin. HeyMany v7 ile Ayarlar → Otomasyon bölümünde her kanal için modu, alıcılar arasındaki bekleme süresini (en az 3 saniye) ve hata durumunda yapılacak işlemi seçebilirsiniz. iPhone’unuzu etkin tutun. Kampanyayı duraklatıp sürdürebilirsiniz. Yeniden denemeden önce yazışmayı kontrol edin. Bir işlemin tamamlanması mesajın teslim edildiğini veya okunduğunu doğrulamaz.",
   "channels": [
     "WhatsApp her iki yöntemi de destekler. WhatsApp Business’ta yalnızca elle gönderim yapılır.",
     "Telegram’da otomatik gönderim için her kişi tek numarayla kaydedilmiş ve eşzamanlanmış olmalıdır.",
-    "Mesajlar, iMessage, RCS veya SMS kullanır. Operatör ücreti uygulanabilir.",
-    "Elle e-posta gönderiminde saptanmış uygulama, otomatik gönderimde Apple Mail kullanılır."
+    "Mesajlar, iMessage, RCS, MMS veya SMS’i seçer. HeyMany v7 ile kişi başına en fazla beş fotoğrafı otomatik olarak gönderebilirsiniz. Önce fotoğraflar ayrı ayrı, ardından varsa metin gönderilir. Operatörünüz ücret alabilir.",
+    "Gönderen seçmediğiniz sürece elle hazırlanan taslaklar saptanmış e-posta uygulamanızda açılır. Otomatik gönderim ve gönderen seçimi için Apple Mail gerekir. HeyMany v7 ile Kimden alanında Mail’de ayarlanmış bir adres seçin ve önce elle hazırlanan bir taslakta kontrol edin."
   ],
   "contacts": "iPhone’unuzdaki Kişiler uygulamasından seçim yapın, bilgileri elle girin, bir tablo yapıştırın veya CSV, TSV, TXT, vCard ve XLSX dosyalarını içe aktarın. Çalışma sayfasını seçin, sütunları alanlarla eşleştirin ve yerel numaralar için ülkeyi belirtin. Kaydetmeden önce yinelenen kayıtları inceleyin ve hatalı bilgileri düzeltin.",
   "manage": "Pro, aylık veya yıllık isteğe bağlı bir aboneliktir. Fiyat satın almadan önce gösterilir. Onay verdiğinizde ücret Apple Hesabınıza yansıtılır. Dönem bitmeden en az 24 saat önce iptal etmezseniz abonelik otomatik yenilenir. Aboneliğinizi hesap ayarlarından yönetebilir veya iptal edebilirsiniz.",

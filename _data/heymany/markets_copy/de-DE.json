@@ -18,12 +18,12 @@
     "Lesen Sie die persönlichen Nachrichten, ergänzen Sie fehlende Angaben und prüfen Sie die Rufnummern oder E-Mail-Adressen."
   ],
   "plans": "Der manuelle Versand ist kostenlos. Prüfen und senden Sie jeden Entwurf in der gewählten App. Die erste automatische Kampagne ist ohne Abo enthalten. Für weitere automatische Kampagnen ist Pro erforderlich.",
-  "setup": "Fügen Sie den Kurzbefehl in den Einstellungen hinzu und prüfen Sie die Verbindung mit Apples App „Kurzbefehle“. Lassen Sie Ihr iPhone beim Versand aktiv. Bestimmen Sie den Abstand zwischen Nachrichten, pausieren Sie die Kampagne und setzen Sie sie später fort. Prüfen Sie bei einem unklaren Ergebnis vor dem nächsten Versuch den Verlauf und die verwendete App. Eine abgeschlossene Aktion bestätigt weder Zustellung noch Lesen.",
+  "setup": "Installieren Sie den Apple-Kurzbefehl Ihrer HeyMany-Version und prüfen Sie die Verbindung unter Einstellungen → Kurzbefehl zum Senden. Mit HeyMany v7 legen Sie unter Einstellungen → Automatisierung für jeden Kanal den Modus, die Pause zwischen Personen (ab 3 Sekunden) und das Verhalten bei Fehlern fest. Lassen Sie das iPhone aktiv. Sie können pausieren und fortfahren. Prüfen Sie vor einem erneuten Versuch den Chat. Eine abgeschlossene Aktion bestätigt weder die Zustellung noch das Lesen.",
   "channels": [
     "WhatsApp unterstützt beide Modi. Bei WhatsApp Business ist nur der manuelle Versand möglich.",
     "Für Telegram benötigt die Automatik je Person einen synchronisierten Kontakt mit nur einer Nummer.",
-    "Nachrichten wählt iMessage, RCS oder SMS. Mobilfunkkosten können anfallen.",
-    "E-Mails versenden Sie manuell über Ihre Standard-App, automatisch über Apple Mail."
+    "Die App „Nachrichten“ wählt iMessage, RCS, MMS oder SMS. Mit HeyMany v7 können Sie automatisch bis zu fünf Fotos pro Person senden. Die Fotos werden einzeln verschickt, danach folgt der optionale Text. Mobilfunkkosten können anfallen.",
+    "Manuelle Entwürfe öffnen sich in Ihrer Standard-Mail-App, sofern Sie keine Absenderadresse auswählen. Der automatische Versand und die Auswahl der Absenderadresse erfordern Apple Mail. Wählen Sie mit HeyMany v7 unter „Von“ eine in Mail eingerichtete Adresse und prüfen Sie diese zuerst in einem manuellen Entwurf."
   ],
   "contacts": "Übernehmen Sie Kontakte vom iPhone, tragen Sie die Daten von Hand ein, fügen Sie eine Tabelle ein oder importieren Sie CSV-, TSV-, TXT-, vCard- und XLSX-Dateien. Wählen Sie das Tabellenblatt, ordnen Sie die Spalten zu und geben Sie für lokale Nummern das Land an. Vor dem Speichern können Sie doppelte Einträge prüfen und Fehler korrigieren.",
   "manage": "Pro ist ein optionales Monats- oder Jahresabo. Apple zeigt den Preis vor dem Kauf an und belastet Ihren Apple Account bei Bestätigung. Das Abo verlängert sich automatisch, sofern Sie es nicht mindestens 24 Stunden vor Ablauf kündigen. Verwalten Sie es in Ihren Accounteinstellungen.",

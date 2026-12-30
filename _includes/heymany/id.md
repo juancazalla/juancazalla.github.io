@@ -1,4 +1,4 @@
-Berlaku sejak 29 Desember 2026
+Berlaku sejak 30 Desember 2026
 
 HeyMany dikembangkan oleh Juan Cazalla Estrella. Kebijakan ini menjelaskan informasi yang digunakan saat Anda menyiapkan dan mengirim pesan yang disesuaikan untuk setiap orang.
 
@@ -7,6 +7,12 @@ HeyMany dikembangkan oleh Juan Cazalla Estrella. Kebijakan ini menjelaskan infor
 Kontak yang Anda pilih untuk diimpor, grup, templat, kolom khusus, dan riwayat kampanye disimpan di perangkat Anda. Jika iCloud tersedia, data ini diselaraskan melalui basis data CloudKit pribadi milik app di Akun Apple Anda. Kami tidak mengoperasikan server yang menerima buku alamat atau isi pesan Anda. Anda dapat menggunakan app secara lokal tanpa iCloud.
 
 HeyMany meminta akses ke Kontak saat Anda mengimpor kontak atau mengirim pesan Telegram secara otomatis. Untuk Telegram, app memeriksa apakah nomor telepon cocok dengan tepat satu kontak di perangkat Anda. Anda dapat membatasi atau mencabut akses di Pengaturan iOS dan menghapus kontak yang diimpor di HeyMany.
+
+## Foto dan alamat pengirim
+
+HeyMany hanya mengakses foto yang Anda pilih melalui pemilih foto iOS. Aplikasi menyimpan salinan JPEG tanpa tag GPS asli dan meneruskannya ke Pesan. Untuk pengiriman otomatis, Pintasan mengambil setiap foto menggunakan pengenal sekali pakai.
+
+Daftar alamat pengirim yang Anda tambahkan dan alamat pilihan Anda tetap tersimpan di perangkat ini. Jika Anda memilih pengirim, HeyMany meneruskan alamatnya ke Apple Mail. Alamat pengirim yang dipilih dan salinan foto menjadi bagian dari kampanye, disertakan dalam cadangan yang diekspor, dan diselaraskan dengan basis data iCloud pribadi Anda jika tersedia.
 
 ## Mengirim melalui app lain
 

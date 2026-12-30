@@ -18,12 +18,12 @@
     "Review each copy. Fill in missing details and check the destinations before you start sending."
   ],
   "plans": "Send manually at no charge. Open each draft in the selected app, review it and send it yourself. Your first automatic campaign is included without a subscription. Further automatic campaigns require Pro.",
-  "setup": "Automatic sending uses Apple Shortcuts. Add the sending shortcut from Settings, check the connection and keep your iPhone active during the campaign. Set the interval between messages, pause when needed and resume from the campaign screen. Review the results before retrying an uncertain send. A completed action does not confirm delivery or a read receipt.",
+  "setup": "Install the Apple shortcut included with your version of HeyMany and check the connection under Settings → Sending Shortcut. With HeyMany v7, choose the mode, pause between people (from 3 seconds) and error handling by channel under Settings → Automation. Keep your iPhone active. You can pause and resume. Check the conversation before retrying. A completed action does not confirm delivery or reading.",
   "channels": [
     "WhatsApp supports both sending modes. WhatsApp Business is manual only.",
     "For automatic Telegram messages, save each recipient as a synced contact with a single phone number.",
-    "Messages chooses iMessage, RCS or SMS. Carrier charges may apply.",
-    "Use your default email app for manual drafts. Automatic email requires Apple Mail."
+    "Messages chooses iMessage, RCS, MMS or SMS. With HeyMany v7 you can automate up to five photos per person. Each photo is sent separately before any text. Carrier charges may apply.",
+    "Manual drafts open in your default email app unless you choose a sender. For automatic sending or a specific sender, use Apple Mail. With HeyMany v7, set From to an address configured in Mail and check it in a manual draft first."
   ],
   "contacts": "Choose people from iPhone Contacts, enter details by hand, paste a table or import CSV, TSV, TXT, vCard or XLSX files. Select a worksheet, match the columns and review phone numbers, email addresses and duplicates before saving. Choose the country for local numbers and correct entries as you go.",
   "manage": "Pro is an optional monthly or annual subscription. Apple displays the price before purchase and charges your Apple Account when you confirm. It renews automatically unless you cancel at least 24 hours before the end of the current period. Manage or cancel in your Apple Account settings.",

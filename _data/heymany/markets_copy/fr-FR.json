@@ -18,12 +18,12 @@
     "Parcourez les messages, complétez les informations manquantes et vérifiez chaque numéro ou adresse."
   ],
   "plans": "L’envoi manuel est gratuit. Chaque brouillon s’ouvre dans l’application choisie pour que vous puissiez le relire et l’envoyer. La première campagne automatique est incluse sans abonnement. Les suivantes nécessitent Pro.",
-  "setup": "L’automatisation utilise Raccourcis d’Apple. Ajoutez le raccourci depuis les réglages, vérifiez la connexion et gardez votre iPhone actif pendant l’envoi. Réglez l’intervalle entre les messages, faites une pause et reprenez le moment venu. En cas de doute, consultez l’historique et l’application d’envoi avant de réessayer. Une action terminée ne confirme ni la réception ni la lecture.",
+  "setup": "Installez le raccourci Apple fourni avec votre version de HeyMany et vérifiez la connexion dans Réglages → Raccourci d’envoi. Avec HeyMany v7, choisissez le mode, la pause entre deux personnes (dès 3 secondes) et la gestion des erreurs par canal dans Réglages → Automatisation. Gardez votre iPhone actif. Vous pouvez suspendre et reprendre la campagne. Vérifiez la conversation avant de réessayer. Une action terminée ne confirme ni la réception ni la lecture.",
   "channels": [
     "WhatsApp propose les deux modes. WhatsApp Business fonctionne en mode manuel uniquement.",
     "Pour automatiser Telegram, enregistrez chaque destinataire dans une fiche synchronisée avec un seul numéro.",
-    "Messages choisit iMessage, RCS ou SMS. Des frais d’opérateur peuvent s’appliquer.",
-    "L’envoi manuel utilise votre messagerie par défaut. L’envoi automatique d’e-mails requiert Mail d’Apple."
+    "Messages choisit entre iMessage, RCS, MMS et SMS. Avec HeyMany v7, vous pouvez automatiser l’envoi de cinq photos par personne au maximum. Chaque photo est envoyée séparément avant le texte éventuel. Votre opérateur peut facturer ces envois.",
+    "Les brouillons manuels s’ouvrent dans votre app de messagerie par défaut, sauf si vous choisissez un expéditeur. L’envoi automatique et le choix de l’expéditeur nécessitent Mail d’Apple. Avec HeyMany v7, choisissez dans « De » une adresse configurée dans Mail et vérifiez-la d’abord dans un brouillon manuel."
   ],
   "contacts": "Sélectionnez des personnes dans Contacts sur votre iPhone, saisissez leurs coordonnées, collez un tableau ou importez des fichiers CSV, TSV, TXT, vCard ou XLSX. Choisissez la feuille, associez les colonnes aux champs et précisez le pays des numéros locaux. Vérifiez les doublons et corrigez les coordonnées avant d’enregistrer la liste.",
   "manage": "Pro est un abonnement mensuel ou annuel facultatif. Le prix s’affiche avant la confirmation. Apple débite votre compte à l’achat. L’abonnement se renouvelle automatiquement sauf résiliation au moins 24 heures avant la fin de la période en cours. Vous pouvez le gérer dans les réglages de votre compte Apple.",

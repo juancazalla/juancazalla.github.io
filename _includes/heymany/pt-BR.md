@@ -1,4 +1,4 @@
-Em vigor desde 29 de dezembro de 2026
+Em vigor desde 30 de dezembro de 2026
 
 O HeyMany é desenvolvido por Juan Cazalla Estrella. Esta política explica quais informações são usadas quando você prepara e envia mensagens personalizadas.
 
@@ -7,6 +7,12 @@ O HeyMany é desenvolvido por Juan Cazalla Estrella. Esta política explica quai
 Os contatos que você decide importar, grupos, modelos, campos personalizados e histórico de campanhas ficam armazenados no dispositivo. Quando o iCloud está disponível, esses registros são sincronizados pelo banco de dados privado do CloudKit que o app usa na sua Conta Apple. Não mantemos um servidor que receba sua agenda ou o conteúdo das mensagens. Você pode usar o app localmente sem o iCloud.
 
 O HeyMany pede acesso aos Contatos quando você importa pessoas ou automatiza mensagens pelo Telegram. Para o Telegram, o app verifica se o número corresponde a um único contato no dispositivo. Você pode limitar ou revogar o acesso nos Ajustes do iOS e apagar os contatos importados no HeyMany.
+
+## Fotos e endereços de remetente
+
+O HeyMany acessa apenas as fotos que você escolhe no seletor do iOS. Ele salva cópias JPEG sem as etiquetas de GPS originais e as envia ao app Mensagens. Nos envios automáticos, o app Atalhos obtém cada foto com um identificador de uso único.
+
+A lista de endereços de remetente que você adiciona e sua preferência ficam neste dispositivo. Se você escolher um remetente, o HeyMany passa esse endereço ao Mail da Apple. O remetente escolhido e as cópias das fotos fazem parte da campanha, são incluídos nos backups exportados e são sincronizados com seu banco de dados privado do iCloud quando disponível.
 
 ## Envio por outros apps
 

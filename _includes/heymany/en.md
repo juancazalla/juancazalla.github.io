@@ -1,4 +1,4 @@
-Effective from 29 December 2026
+Effective from 30 December 2026
 
 HeyMany is developed by Juan Cazalla Estrella. This policy explains the information used when you prepare and send personalized messages.
 
@@ -7,6 +7,12 @@ HeyMany is developed by Juan Cazalla Estrella. This policy explains the informat
 The contacts you choose to import, groups, templates, personalized fields and campaign history are stored on your device. When iCloud is available, these records synchronize through the app’s private CloudKit database in your Apple account. We do not operate a server that receives your address book or message content. You can use the app locally when iCloud is unavailable.
 
 HeyMany requests Contacts access when you import people or automate Telegram messages. For Telegram, the app checks that the phone number matches a single contact on your device. You can limit or revoke access in iOS Settings and delete imported contacts in HeyMany.
+
+## Photos and sender addresses
+
+HeyMany only accesses photos you select in the iOS picker. It stores JPEG copies without the original GPS tags and passes them to Messages. For automatic sending, Shortcuts retrieves each photo using a single-use identifier.
+
+The list of sender addresses you add and your preferred address stay on this device. If you choose a sender, HeyMany passes that address to Apple Mail. The selected sender and photo copies are part of the campaign, so they are included in exported backups and sync through your private iCloud database when available.
 
 ## Sending through other apps
 

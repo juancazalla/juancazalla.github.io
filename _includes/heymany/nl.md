@@ -1,4 +1,4 @@
-Geldig vanaf 29 december 2026
+Geldig vanaf 30 december 2026
 
 Juan Cazalla Estrella ontwikkelt HeyMany. Hier leest u welke gegevens worden gebruikt als u persoonlijke berichten maakt en verstuurt.
 
@@ -7,6 +7,12 @@ Juan Cazalla Estrella ontwikkelt HeyMany. Hier leest u welke gegevens worden geb
 De contacten die u importeert, groepen, sjablonen, eigen velden en campagnegeschiedenis worden op uw apparaat bewaard. Als iCloud beschikbaar is, worden die gegevens gesynchroniseerd via de privé-CloudKit-database van de app in uw Apple Account. Wij hebben geen server die uw adresboek of de inhoud van uw berichten ontvangt. Ook zonder iCloud kunt u de app lokaal gebruiken.
 
 HeyMany vraagt toegang tot uw contacten als u mensen importeert of automatisch via Telegram verstuurt. Voor Telegram controleert de app of het telefoonnummer bij precies één contact op uw apparaat hoort. U kunt de toegang beperken of intrekken in de instellingen van iOS en geïmporteerde contacten in HeyMany verwijderen.
+
+## Foto’s en afzenderadressen
+
+HeyMany heeft alleen toegang tot de foto’s die u in de fotokiezer van iOS selecteert. De app bewaart JPEG-kopieën zonder de oorspronkelijke gps-tags en geeft ze door aan Berichten. Bij automatisch verzenden haalt Opdrachten elke foto op met een eenmalige identificatiecode.
+
+De lijst met afzenderadressen die u toevoegt en uw voorkeur blijven op dit apparaat. Als u een afzender kiest, geeft HeyMany het adres door aan Apple Mail. Het gekozen adres en de kopieën van de foto’s horen bij de campagne. Ze worden opgenomen in geëxporteerde reservekopieën en gesynchroniseerd met uw privédatabase in iCloud als die beschikbaar is.
 
 ## Versturen via andere apps
 

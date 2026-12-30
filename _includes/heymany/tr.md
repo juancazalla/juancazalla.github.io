@@ -1,4 +1,4 @@
-Yürürlük tarihi 29 Aralık 2026
+Yürürlük tarihi 30 Aralık 2026
 
 HeyMany, Juan Cazalla Estrella tarafından geliştirilmiştir. Bu politika, kişiye özel mesajları hazırlarken ve gönderirken hangi bilgilerin kullanıldığını açıklar.
 
@@ -7,6 +7,12 @@ HeyMany, Juan Cazalla Estrella tarafından geliştirilmiştir. Bu politika, kiş
 İçe aktarmayı seçtiğiniz kişiler, gruplar, şablonlar, özel alanlar ve kampanya geçmişi aygıtınızda saklanır. iCloud kullanılabiliyorsa bu kayıtlar Apple Hesabınızdaki uygulamaya özel CloudKit veri tabanı üzerinden eşzamanlanır. Adres defterinizi veya mesaj içeriklerinizi alan bir sunucu işletmiyoruz. iCloud olmadan da uygulamayı aygıtınızda kullanabilirsiniz.
 
 HeyMany, kişileri içe aktarırken veya Telegram mesajlarını otomatik gönderirken Kişiler’e erişim ister. Telegram için telefon numarasının aygıtınızdaki tek bir kişiyle eşleştiğini kontrol eder. Erişimi iOS Ayarlar uygulamasından sınırlayabilir veya kaldırabilir, içe aktardığınız kişileri HeyMany’den silebilirsiniz.
+
+## Fotoğraflar ve gönderen adresleri
+
+HeyMany yalnızca iOS fotoğraf seçicisinde seçtiğiniz fotoğraflara erişir. Bu fotoğrafların JPEG kopyalarını orijinal GPS etiketleri olmadan kaydeder ve Mesajlar’a aktarır. Otomatik gönderimde Kestirmeler, her fotoğrafı tek kullanımlık bir tanımlayıcıyla alır.
+
+Eklediğiniz gönderen adreslerinin listesi ve adres tercihiniz bu aygıtta kalır. Bir gönderen seçerseniz HeyMany bu adresi Apple Mail’e iletir. Seçilen gönderen adresi ve fotoğraf kopyaları kampanyanın bir parçasıdır. Dışa aktarılan yedeklere eklenir ve kullanılabilir olduğunda özel iCloud veri tabanınızla eşzamanlanır.
 
 ## Diğer uygulamalarla gönderim
 

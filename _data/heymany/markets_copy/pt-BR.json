@@ -18,12 +18,12 @@
     "Leia a mensagem de cada pessoa, preencha os dados que faltam e confira o telefone ou o endereço de e-mail."
   ],
   "plans": "O envio manual é gratuito. Cada rascunho é aberto no aplicativo escolhido para você revisar e enviar. A primeira campanha automática está incluída sem assinatura. As próximas campanhas automáticas exigem o Pro.",
-  "setup": "A automação usa o app Atalhos da Apple. Adicione o atalho nos ajustes do HeyMany e verifique a conexão. Mantenha o iPhone ativo durante a campanha. Defina o intervalo entre as mensagens, pause o envio e retome quando quiser. Em caso de dúvida, confira o histórico e o aplicativo de envio antes de tentar novamente. Uma ação concluída não confirma a entrega nem a leitura.",
+  "setup": "Instale o atalho da Apple incluído na sua versão do HeyMany e verifique a conexão em Ajustes → Atalho de envio. Com o HeyMany v7, escolha o modo, a pausa entre as pessoas (a partir de 3 segundos) e o que fazer em caso de erro para cada canal em Ajustes → Automação. Mantenha o iPhone ativo. Você pode pausar e retomar a campanha. Confira a conversa antes de tentar de novo. Uma ação concluída não confirma a entrega nem a leitura.",
   "channels": [
     "O WhatsApp aceita os dois modos. O WhatsApp Business permite apenas o envio manual.",
     "Para automatizar o Telegram, cada pessoa precisa de um contato sincronizado com um único número.",
-    "O app Mensagens escolhe entre iMessage, RCS e SMS. A operadora pode cobrar pelo envio.",
-    "O e-mail manual usa o app padrão. O automático requer o Mail da Apple."
+    "O app Mensagens escolhe entre iMessage, RCS, MMS e SMS. Com o HeyMany v7, você pode enviar automaticamente até cinco fotos por pessoa. Cada foto é enviada separadamente, antes do texto, se houver. Sua operadora pode cobrar pelo envio.",
+    "Os rascunhos manuais abrem no app de e-mail padrão, a menos que você escolha um remetente. Para o envio automático ou a escolha do remetente, use o Mail da Apple. Com o HeyMany v7, escolha em “De” um endereço configurado no Mail e confira primeiro em um rascunho manual."
   ],
   "contacts": "Selecione pessoas nos Contatos do iPhone, digite os dados, cole uma tabela ou importe arquivos CSV, TSV, TXT, vCard e XLSX. Escolha a aba da planilha, associe as colunas aos campos e indique o país dos números locais. Antes de salvar, confira os contatos duplicados e corrija telefones e endereços.",
   "manage": "O Pro é uma assinatura opcional mensal ou anual. A Apple mostra o preço antes da compra e cobra da sua Conta Apple após a confirmação. A assinatura é renovada automaticamente, a menos que seja cancelada pelo menos 24 horas antes do fim do período atual. Gerencie ou cancele nos ajustes da sua conta.",
